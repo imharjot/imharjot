@@ -53,12 +53,15 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 | Project | Contribution |
 | --- | --- |
+| atuinsh/atuin | [fix\(ai\): keep resume clipboard alive on X11](https://github.com/atuinsh/atuin/pull/4836) |
 | Axios | [Preserve nested Buffer paths in URL-encoded forms](https://github.com/axios/axios/pull/11290) |
 | BerriAI/litellm | [fix\(langfuse\_otel\): include default tags in OTel v2](https://github.com/BerriAI/litellm/pull/49858) |
 | Chainlit | [Apply negative-feedback filters in SQLAlchemy](https://github.com/Chainlit/chainlit/pull/3069) |
 | Crush | [Preserve UTF-8 when truncating fetched content](https://github.com/charmbracelet/crush/pull/4025) |
+| dagger/dagger | [filesync: ignore umask write bits in stat hashes](https://github.com/dagger/dagger/pull/15308) |
 | Drizzle | [Preserve stack traces for unknown CLI errors](https://github.com/drizzle-team/drizzle-orm/pull/5910) |
 | get-value | [Point package types to the built declarations](https://github.com/jonschlinkert/get-value/pull/38) |
+| hivecommons/hive | [🐛 fix: classify completed headless Claude kicks](https://github.com/hivecommons/hive/pull/20433) |
 | LangChain.js | [Keep scalar OpenAI response metadata consistent across chunks](https://github.com/langchain-ai/langchainjs/pull/11084) |
 | LangChain.js | [Handle Anthropic web-fetch results in streaming and serialization](https://github.com/langchain-ai/langchainjs/pull/11064) |
 | LlamaIndex | [Handle empty keyword-table node IDs](https://github.com/run-llama/llama_index/pull/23360) |
@@ -72,7 +75,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 <!-- OSS:COUNTS:START -->
 
-*16 merged OSS PRs · 12 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
+*16 merged OSS PRs · 15 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
 
 <!-- OSS:COUNTS:END -->
 
