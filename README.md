@@ -19,6 +19,8 @@ My recent contributions focus on correctness fixes in backend libraries and AI t
 
 <!-- OSS:MERGED:START -->
 
+- **hivecommons/hive** — [🐛 fix: classify completed headless Claude kicks](https://github.com/hivecommons/hive/pull/20433).
+- **johnkerl/miller** — [fix\(strptime\): reject dangling trailing percent](https://github.com/johnkerl/miller/pull/2338).
 - **charmbracelet/bubbletea** — [fix: preserve exact-width lines printed above the view](https://github.com/charmbracelet/bubbletea/pull/1888).
 - **pingdotgg/t3code** — [fix\(shared\): ignore unfinished quoted Git config continuations](https://github.com/pingdotgg/t3code/pull/30743).
 - **pingdotgg/t3code** — [fix\(server\): read continued core.bare values during onboarding](https://github.com/pingdotgg/t3code/pull/30174).
@@ -63,8 +65,6 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | Drizzle | [Preserve stack traces for unknown CLI errors](https://github.com/drizzle-team/drizzle-orm/pull/5910) |
 | get-value | [Point package types to the built declarations](https://github.com/jonschlinkert/get-value/pull/38) |
 | hashicorp/terraform | [🤖🤖🤖 fix\(provisioner/local-exec\): report null command](https://github.com/hashicorp/terraform/pull/39601) |
-| hivecommons/hive | [🐛 fix: classify completed headless Claude kicks](https://github.com/hivecommons/hive/pull/20433) |
-| johnkerl/miller | [fix\(strptime\): reject dangling trailing percent](https://github.com/johnkerl/miller/pull/2338) |
 | LangChain.js | [Keep scalar OpenAI response metadata consistent across chunks](https://github.com/langchain-ai/langchainjs/pull/11084) |
 | LangChain.js | [Handle Anthropic web-fetch results in streaming and serialization](https://github.com/langchain-ai/langchainjs/pull/11064) |
 | LlamaIndex | [Handle empty keyword-table node IDs](https://github.com/run-llama/llama_index/pull/23360) |
@@ -79,7 +79,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 <!-- OSS:COUNTS:START -->
 
-*16 merged OSS PRs · 19 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
+*18 merged OSS PRs · 17 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
 
 <!-- OSS:COUNTS:END -->
 
