@@ -55,12 +55,13 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 | Project | Contribution |
 | --- | --- |
-| atuinsh/atuin | [fix\(ai\): keep resume clipboard alive on X11](https://github.com/atuinsh/atuin/pull/4836) |
+| atuinsh/atuin | [fix: keep resume clipboard alive on X11](https://github.com/atuinsh/atuin/pull/4836) |
 | Axios | [Preserve nested Buffer paths in URL-encoded forms](https://github.com/axios/axios/pull/11290) |
 | BerriAI/litellm | [fix\(langfuse\_otel\): include default tags in OTel v2](https://github.com/BerriAI/litellm/pull/49858) |
 | Chainlit | [Apply negative-feedback filters in SQLAlchemy](https://github.com/Chainlit/chainlit/pull/3069) |
 | Crush | [Preserve UTF-8 when truncating fetched content](https://github.com/charmbracelet/crush/pull/4025) |
 | dagger/dagger | [filesync: ignore umask write bits in stat hashes](https://github.com/dagger/dagger/pull/15308) |
+| dask/dask | [\[unsupervised AI\] Memoize Expr.\_substitute results to avoid exponential fused optimize](https://github.com/dask/dask/pull/12821) |
 | denoland/deno | [fix\(core\): unlock ArenaSharedAtomic after failed allocation](https://github.com/denoland/deno/pull/37247) |
 | Drizzle | [Preserve stack traces for unknown CLI errors](https://github.com/drizzle-team/drizzle-orm/pull/5910) |
 | get-value | [Point package types to the built declarations](https://github.com/jonschlinkert/get-value/pull/38) |
@@ -69,8 +70,14 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | LlamaIndex | [Handle empty keyword-table node IDs](https://github.com/run-llama/llama_index/pull/23360) |
 | Pino | [Declare optional lastId on multistream results](https://github.com/pinojs/pino/pull/2454) |
 | Pino serializers | [Serialize both branches of SuppressedError](https://github.com/pinojs/pino-std-serializers/pull/207) |
+| prettier/prettier | [Fix HTML indentation in markdown task list items](https://github.com/prettier/prettier/pull/20659) |
 | quickwit-oss/quickwit | [fix: clarify aggregation shape in Swagger schema](https://github.com/quickwit-oss/quickwit/pull/7067) |
+| sqlc-dev/sqlc | [codegen/golang: map sized SQLite types like CHAR\(255\) and BOOLEAN\(2\)](https://github.com/sqlc-dev/sqlc/pull/4727) |
+| sqlc-dev/sqlc | [compiler: resolve schema-qualified column refs in GROUP BY and ORDER BY](https://github.com/sqlc-dev/sqlc/pull/4726) |
 | textgen | [Fix prefix collisions in bare tool-call names](https://github.com/oobabooga/textgen/pull/7667) |
+| traefik/traefik | [Apply more\_\* header directives before add\_header](https://github.com/traefik/traefik/pull/14428) |
+| traefik/traefik | [Trim quotes from add\_header header name](https://github.com/traefik/traefik/pull/14427) |
+| typeorm/typeorm | [fix\(query-builder\): match quoted select alias when ordering paginated joins](https://github.com/typeorm/typeorm/pull/13141) |
 
 </details>
 
@@ -78,7 +85,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 <!-- OSS:COUNTS:START -->
 
-*18 merged OSS PRs · 16 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
+*18 merged OSS PRs · 23 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
 
 <!-- OSS:COUNTS:END -->
 
