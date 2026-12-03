@@ -19,6 +19,7 @@ My recent contributions focus on correctness fixes in backend libraries and AI t
 
 <!-- OSS:MERGED:START -->
 
+- **atuinsh/atuin** — [fix: keep resume clipboard alive on X11](https://github.com/atuinsh/atuin/pull/4836).
 - **hivecommons/hive** — [🐛 fix: classify completed headless Claude kicks](https://github.com/hivecommons/hive/pull/20433).
 - **johnkerl/miller** — [fix\(strptime\): reject dangling trailing percent](https://github.com/johnkerl/miller/pull/2338).
 - **charmbracelet/bubbletea** — [fix: preserve exact-width lines printed above the view](https://github.com/charmbracelet/bubbletea/pull/1888).
@@ -55,7 +56,6 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 | Project | Contribution |
 | --- | --- |
-| atuinsh/atuin | [fix: keep resume clipboard alive on X11](https://github.com/atuinsh/atuin/pull/4836) |
 | Axios | [Preserve nested Buffer paths in URL-encoded forms](https://github.com/axios/axios/pull/11290) |
 | BerriAI/litellm | [fix\(langfuse\_otel\): include default tags in OTel v2](https://github.com/BerriAI/litellm/pull/49858) |
 | Chainlit | [Apply negative-feedback filters in SQLAlchemy](https://github.com/Chainlit/chainlit/pull/3069) |
@@ -85,7 +85,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 <!-- OSS:COUNTS:START -->
 
-*18 merged OSS PRs · 23 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
+*19 merged OSS PRs · 22 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
 
 <!-- OSS:COUNTS:END -->
 
