@@ -66,20 +66,27 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | Drizzle | [Preserve stack traces for unknown CLI errors](https://github.com/drizzle-team/drizzle-orm/pull/5910) |
 | get-value | [Point package types to the built declarations](https://github.com/jonschlinkert/get-value/pull/38) |
 | highlightjs/highlight.js | [fix\(csharp\) keep method highlighting for nested generic and tuple return types](https://github.com/highlightjs/highlight.js/pull/4621) |
+| ipfs/kubo | [fix\(autotls\): apply Addresses.NoAnnounce to AutoTLS short addresses](https://github.com/ipfs/kubo/pull/11511) |
 | LangChain.js | [Keep scalar OpenAI response metadata consistent across chunks](https://github.com/langchain-ai/langchainjs/pull/11084) |
 | LangChain.js | [Handle Anthropic web-fetch results in streaming and serialization](https://github.com/langchain-ai/langchainjs/pull/11064) |
 | LlamaIndex | [Handle empty keyword-table node IDs](https://github.com/run-llama/llama_index/pull/23360) |
+| NousResearch/hermes-agent | [fix\(tools\): treat macOS "Operation not permitted" as a skipped path in search\_files](https://github.com/NousResearch/hermes-agent/pull/169432) |
 | Pino | [Declare optional lastId on multistream results](https://github.com/pinojs/pino/pull/2454) |
 | Pino serializers | [Serialize both branches of SuppressedError](https://github.com/pinojs/pino-std-serializers/pull/207) |
 | plotly/plotly.js | [Keep \`\_template\` out of the rangeslider y-axis in layout](https://github.com/plotly/plotly.js/pull/8234) |
+| pmndrs/react-spring | [fix: apply the final frame to the DOM before onRest](https://github.com/pmndrs/react-spring/pull/2707) |
 | prettier/prettier | [Fix HTML indentation in markdown task list items](https://github.com/prettier/prettier/pull/20659) |
 | quickwit-oss/quickwit | [fix: clarify aggregation shape in Swagger schema](https://github.com/quickwit-oss/quickwit/pull/7067) |
+| sqlc-dev/sqlc | [compiler: register CTEs declared inside subqueries and other CTEs](https://github.com/sqlc-dev/sqlc/pull/4749) |
+| sqlc-dev/sqlc | [catalog: skip LIKE columns already added by INHERITS](https://github.com/sqlc-dev/sqlc/pull/4748) |
 | sqlc-dev/sqlc | [codegen/golang: map sized SQLite types like CHAR\(255\) and BOOLEAN\(2\)](https://github.com/sqlc-dev/sqlc/pull/4727) |
 | sqlc-dev/sqlc | [compiler: resolve schema-qualified column refs in GROUP BY and ORDER BY](https://github.com/sqlc-dev/sqlc/pull/4726) |
 | textgen | [Fix prefix collisions in bare tool-call names](https://github.com/oobabooga/textgen/pull/7667) |
 | traefik/traefik | [Apply more\_\* header directives before add\_header](https://github.com/traefik/traefik/pull/14428) |
 | traefik/traefik | [Trim quotes from add\_header header name](https://github.com/traefik/traefik/pull/14427) |
+| tsenart/vegeta | [attack: make -rate=infinity mean an unlimited rate](https://github.com/tsenart/vegeta/pull/773) |
 | typeorm/typeorm | [fix\(query-builder\): match quoted select alias when ordering paginated joins](https://github.com/typeorm/typeorm/pull/13141) |
+| wezterm/wezterm | [mux: measure get-pane-direction from the given pane, not the active one](https://github.com/wezterm/wezterm/pull/8478) |
 
 </details>
 
@@ -87,7 +94,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 <!-- OSS:COUNTS:START -->
 
-*19 merged OSS PRs · 24 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
+*19 merged OSS PRs · 31 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
 
 <!-- OSS:COUNTS:END -->
 
