@@ -19,6 +19,8 @@ My recent contributions focus on correctness fixes in backend libraries and AI t
 
 <!-- OSS:MERGED:START -->
 
+- **plotly/plotly.js** — [Keep \`\_template\` out of the rangeslider y-axis in layout](https://github.com/plotly/plotly.js/pull/8234).
+- **nushell/nushell** — [fix\(parser\): reject closure parameters on a \`def\` body](https://github.com/nushell/nushell/pull/19898).
 - **atuinsh/atuin** — [fix: keep resume clipboard alive on X11](https://github.com/atuinsh/atuin/pull/4836).
 - **hivecommons/hive** — [🐛 fix: classify completed headless Claude kicks](https://github.com/hivecommons/hive/pull/20433).
 - **johnkerl/miller** — [fix\(strptime\): reject dangling trailing percent](https://github.com/johnkerl/miller/pull/2338).
@@ -58,6 +60,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | --- | --- |
 | Axios | [Preserve nested Buffer paths in URL-encoded forms](https://github.com/axios/axios/pull/11290) |
 | BerriAI/litellm | [fix\(langfuse\_otel\): include default tags in OTel v2](https://github.com/BerriAI/litellm/pull/49858) |
+| biomejs/biome | [fix\(noUselessElse\): withhold the fix when else declarations would collide with the enclosing scope](https://github.com/biomejs/biome/pull/13755) |
 | Chainlit | [Apply negative-feedback filters in SQLAlchemy](https://github.com/Chainlit/chainlit/pull/3069) |
 | Crush | [Preserve UTF-8 when truncating fetched content](https://github.com/charmbracelet/crush/pull/4025) |
 | dagger/dagger | [filesync: ignore umask write bits in stat hashes](https://github.com/dagger/dagger/pull/15308) |
@@ -75,7 +78,6 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | NousResearch/hermes-agent | [fix\(tools\): treat macOS "Operation not permitted" as a skipped path in search\_files](https://github.com/NousResearch/hermes-agent/pull/169432) |
 | Pino | [Declare optional lastId on multistream results](https://github.com/pinojs/pino/pull/2454) |
 | Pino serializers | [Serialize both branches of SuppressedError](https://github.com/pinojs/pino-std-serializers/pull/207) |
-| plotly/plotly.js | [Keep \`\_template\` out of the rangeslider y-axis in layout](https://github.com/plotly/plotly.js/pull/8234) |
 | pmndrs/react-spring | [fix: apply the final frame to the DOM before onRest](https://github.com/pmndrs/react-spring/pull/2707) |
 | prettier/prettier | [Fix HTML indentation in markdown task list items](https://github.com/prettier/prettier/pull/20659) |
 | puckeditor/puck | [fix: keep children of &lt;Puck&gt; mounted when the preview mounts](https://github.com/puckeditor/puck/pull/1970) |
@@ -84,6 +86,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | sqlc-dev/sqlc | [catalog: skip LIKE columns already added by INHERITS](https://github.com/sqlc-dev/sqlc/pull/4748) |
 | sqlc-dev/sqlc | [codegen/golang: map sized SQLite types like CHAR\(255\) and BOOLEAN\(2\)](https://github.com/sqlc-dev/sqlc/pull/4727) |
 | sqlc-dev/sqlc | [compiler: resolve schema-qualified column refs in GROUP BY and ORDER BY](https://github.com/sqlc-dev/sqlc/pull/4726) |
+| sveltejs/svelte | [fix: don't count async work of an uncommitted fork in \`$effect.pending\(\)\`](https://github.com/sveltejs/svelte/pull/19703) |
 | textgen | [Fix prefix collisions in bare tool-call names](https://github.com/oobabooga/textgen/pull/7667) |
 | traefik/traefik | [Apply more\_\* header directives before add\_header](https://github.com/traefik/traefik/pull/14428) |
 | traefik/traefik | [Trim quotes from add\_header header name](https://github.com/traefik/traefik/pull/14427) |
@@ -97,7 +100,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 <!-- OSS:COUNTS:START -->
 
-*19 merged OSS PRs · 34 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
+*21 merged OSS PRs · 35 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
 
 <!-- OSS:COUNTS:END -->
 
