@@ -19,6 +19,7 @@ My recent contributions focus on correctness fixes in backend libraries and AI t
 
 <!-- OSS:MERGED:START -->
 
+- **go-gitea/gitea** — [fix\(admin\): list bot accounts' emails in the admin email list](https://github.com/go-gitea/gitea/pull/40843).
 - **plotly/plotly.js** — [Keep \`\_template\` out of the rangeslider y-axis in layout](https://github.com/plotly/plotly.js/pull/8234).
 - **nushell/nushell** — [fix\(parser\): reject closure parameters on a \`def\` body](https://github.com/nushell/nushell/pull/19898).
 - **atuinsh/atuin** — [fix: keep resume clipboard alive on X11](https://github.com/atuinsh/atuin/pull/4836).
@@ -68,7 +69,6 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | denoland/deno | [fix\(core\): unlock ArenaSharedAtomic after failed allocation](https://github.com/denoland/deno/pull/37247) |
 | Drizzle | [Preserve stack traces for unknown CLI errors](https://github.com/drizzle-team/drizzle-orm/pull/5910) |
 | get-value | [Point package types to the built declarations](https://github.com/jonschlinkert/get-value/pull/38) |
-| go-gitea/gitea | [fix\(admin\): list bot accounts' emails in the admin email list](https://github.com/go-gitea/gitea/pull/40843) |
 | highlightjs/highlight.js | [fix\(csharp\) keep method highlighting for nested generic and tuple return types](https://github.com/highlightjs/highlight.js/pull/4621) |
 | ipfs/kubo | [fix\(autotls\): apply Addresses.NoAnnounce to AutoTLS short addresses](https://github.com/ipfs/kubo/pull/11511) |
 | LangChain.js | [Keep scalar OpenAI response metadata consistent across chunks](https://github.com/langchain-ai/langchainjs/pull/11084) |
@@ -100,7 +100,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 <!-- OSS:COUNTS:START -->
 
-*21 merged OSS PRs · 35 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
+*22 merged OSS PRs · 34 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
 
 <!-- OSS:COUNTS:END -->
 
