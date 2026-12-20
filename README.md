@@ -19,6 +19,8 @@ My recent contributions focus on correctness fixes in backend libraries and AI t
 
 <!-- OSS:MERGED:START -->
 
+- **browserslist/browserslist** — [Show error instead of stack trace for unknown coverage region in CLI](https://github.com/browserslist/browserslist/pull/981).
+- **postcss/autoprefixer** — [Do not throw on empty flex and transition values](https://github.com/postcss/autoprefixer/pull/1605).
 - **go-gitea/gitea** — [fix\(admin\): list bot accounts' emails in the admin email list](https://github.com/go-gitea/gitea/pull/40843).
 - **plotly/plotly.js** — [Keep \`\_template\` out of the rangeslider y-axis in layout](https://github.com/plotly/plotly.js/pull/8234).
 - **nushell/nushell** — [fix\(parser\): reject closure parameters on a \`def\` body](https://github.com/nushell/nushell/pull/19898).
@@ -63,7 +65,6 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | Axios | [Preserve nested Buffer paths in URL-encoded forms](https://github.com/axios/axios/pull/11290) |
 | BerriAI/litellm | [fix\(langfuse\_otel\): include default tags in OTel v2](https://github.com/BerriAI/litellm/pull/49858) |
 | biomejs/biome | [fix\(noUselessElse\): withhold the fix when else declarations would collide with the enclosing scope](https://github.com/biomejs/biome/pull/13755) |
-| browserslist/browserslist | [Show error instead of stack trace for unknown coverage region in CLI](https://github.com/browserslist/browserslist/pull/981) |
 | Chainlit | [Apply negative-feedback filters in SQLAlchemy](https://github.com/Chainlit/chainlit/pull/3069) |
 | cloudevents/sdk-go | [fix\(event\): return an error for an unparseable dataschema or schemaurl](https://github.com/cloudevents/sdk-go/pull/1413) |
 | Crush | [Preserve UTF-8 when truncating fetched content](https://github.com/charmbracelet/crush/pull/4025) |
@@ -93,7 +94,6 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | Pino serializers | [Serialize both branches of SuppressedError](https://github.com/pinojs/pino-std-serializers/pull/207) |
 | pipecat-ai/pipecat-client-web | [fix\(client-js\): reject makeRequest when the request can't be built](https://github.com/pipecat-ai/pipecat-client-web/pull/319) |
 | pmndrs/react-spring | [fix: apply the final frame to the DOM before onRest](https://github.com/pmndrs/react-spring/pull/2707) |
-| postcss/autoprefixer | [Do not throw on empty flex and transition values](https://github.com/postcss/autoprefixer/pull/1605) |
 | postcss/postcss | [Accept arrays of props objects and strings in append\(\), prepend\(\) and friends](https://github.com/postcss/postcss/pull/2236) |
 | PostHog/posthog-android | [fix\(server\): clamp relative flag dates per month step and reject non-ASCII wildcard digits](https://github.com/PostHog/posthog-android/pull/1088) |
 | PostHog/posthog-go | [fix\(flags\): don't read Go-only number spellings as numbers in local comparisons](https://github.com/PostHog/posthog-go/pull/545) |
@@ -125,7 +125,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 <!-- OSS:COUNTS:START -->
 
-*22 merged OSS PRs · 59 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
+*24 merged OSS PRs · 57 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
 
 <!-- OSS:COUNTS:END -->
 
