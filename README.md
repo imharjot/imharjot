@@ -59,31 +59,46 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 | Project | Contribution |
 | --- | --- |
+| Arize-ai/openinference | [fix\(mistralai\): record tool call arguments given as a JSON object](https://github.com/Arize-ai/openinference/pull/4829) |
 | Axios | [Preserve nested Buffer paths in URL-encoded forms](https://github.com/axios/axios/pull/11290) |
 | BerriAI/litellm | [fix\(langfuse\_otel\): include default tags in OTel v2](https://github.com/BerriAI/litellm/pull/49858) |
 | biomejs/biome | [fix\(noUselessElse\): withhold the fix when else declarations would collide with the enclosing scope](https://github.com/biomejs/biome/pull/13755) |
 | browserslist/browserslist | [Show error instead of stack trace for unknown coverage region in CLI](https://github.com/browserslist/browserslist/pull/981) |
 | Chainlit | [Apply negative-feedback filters in SQLAlchemy](https://github.com/Chainlit/chainlit/pull/3069) |
+| cloudevents/sdk-go | [fix\(event\): return an error for an unparseable dataschema or schemaurl](https://github.com/cloudevents/sdk-go/pull/1413) |
 | Crush | [Preserve UTF-8 when truncating fetched content](https://github.com/charmbracelet/crush/pull/4025) |
 | dagger/dagger | [filesync: ignore umask write bits in stat hashes](https://github.com/dagger/dagger/pull/15308) |
 | dask/dask | [\[unsupervised AI\] Memoize Expr.\_substitute results to avoid exponential fused optimize](https://github.com/dask/dask/pull/12821) |
 | denoland/deno | [fix\(core\): unlock ArenaSharedAtomic after failed allocation](https://github.com/denoland/deno/pull/37247) |
 | Drizzle | [Preserve stack traces for unknown CLI errors](https://github.com/drizzle-team/drizzle-orm/pull/5910) |
 | fastify/light-my-request | [fix: split a string payload by bytes, not by UTF-16 code unit](https://github.com/fastify/light-my-request/pull/429) |
+| fern-api/fern | [fix\(cli\): keep inline OpenAPI types from replacing a same-named component schema](https://github.com/fern-api/fern/pull/19007) |
 | get-value | [Point package types to the built declarations](https://github.com/jonschlinkert/get-value/pull/38) |
+| getlago/lago-go-client | [fix: keep default base URL valid when SetUseIngestService\(false\) is called](https://github.com/getlago/lago-go-client/pull/389) |
+| getlago/lago-ruby-client | [fix: keep the api\_url path prefix on endpoints outside the resource path](https://github.com/getlago/lago-ruby-client/pull/404) |
+| getsentry/sentry-php | [fix\(dsn\): Reject DSNs without a project ID](https://github.com/getsentry/sentry-php/pull/2533) |
+| getsentry/sentry-ruby | [fix\(baggage\): follow W3C percent-encoding and member syntax](https://github.com/getsentry/sentry-ruby/pull/3288) |
 | highlightjs/highlight.js | [fix\(csharp\) keep method highlighting for nested generic and tuple return types](https://github.com/highlightjs/highlight.js/pull/4621) |
+| Infisical/infisical | [fix\(secret-sync\): keep quoted values intact in Laravel Forge env file sync](https://github.com/Infisical/infisical/pull/10735) |
 | ipfs/kubo | [fix\(autotls\): apply Addresses.NoAnnounce to AutoTLS short addresses](https://github.com/ipfs/kubo/pull/11511) |
 | LangChain.js | [Keep scalar OpenAI response metadata consistent across chunks](https://github.com/langchain-ai/langchainjs/pull/11084) |
 | LangChain.js | [Handle Anthropic web-fetch results in streaming and serialization](https://github.com/langchain-ai/langchainjs/pull/11064) |
+| langwatch/langwatch | [fix\(python-sdk\): end the LLM span when an async OpenAI request fails](https://github.com/langwatch/langwatch/pull/10763) |
 | LlamaIndex | [Handle empty keyword-table node IDs](https://github.com/run-llama/llama_index/pull/23360) |
 | mobile-dev-inc/Maestro | [fix\(web\): retry reading the window size instead of crashing on a null](https://github.com/mobile-dev-inc/Maestro/pull/3847) |
 | NousResearch/hermes-agent | [fix\(tools\): treat macOS "Operation not permitted" as a skipped path in search\_files](https://github.com/NousResearch/hermes-agent/pull/169432) |
+| onyx-dot-app/onyx | [fix\(file-processing\): read the whole ONYX\_METADATA JSON when a value contains a brace](https://github.com/onyx-dot-app/onyx/pull/20067) |
 | pdm-project/pdm | [fix\(export\): strip extras with --no-extras when exporting from pyproject.toml](https://github.com/pdm-project/pdm/pull/4079) |
 | Pino | [Declare optional lastId on multistream results](https://github.com/pinojs/pino/pull/2454) |
 | Pino serializers | [Serialize both branches of SuppressedError](https://github.com/pinojs/pino-std-serializers/pull/207) |
+| pipecat-ai/pipecat-client-web | [fix\(client-js\): reject makeRequest when the request can't be built](https://github.com/pipecat-ai/pipecat-client-web/pull/319) |
 | pmndrs/react-spring | [fix: apply the final frame to the DOM before onRest](https://github.com/pmndrs/react-spring/pull/2707) |
 | postcss/autoprefixer | [Do not throw on empty flex and transition values](https://github.com/postcss/autoprefixer/pull/1605) |
 | postcss/postcss | [Accept arrays of props objects and strings in append\(\), prepend\(\) and friends](https://github.com/postcss/postcss/pull/2236) |
+| PostHog/posthog-android | [fix\(server\): clamp relative flag dates per month step and reject non-ASCII wildcard digits](https://github.com/PostHog/posthog-android/pull/1088) |
+| PostHog/posthog-go | [fix\(flags\): don't read Go-only number spellings as numbers in local comparisons](https://github.com/PostHog/posthog-go/pull/545) |
+| PostHog/posthog-python | [fix\(flags\): reject non-ASCII digits in semver values](https://github.com/PostHog/posthog-python/pull/1414) |
+| PostHog/posthog-ruby | [fix\(flags\): treat a semver that starts with - or + as invalid instead of raising NoMethodError](https://github.com/PostHog/posthog-ruby/pull/455) |
 | prettier/prettier | [Fix HTML indentation in markdown task list items](https://github.com/prettier/prettier/pull/20659) |
 | puckeditor/puck | [fix: keep children of &lt;Puck&gt; mounted when the preview mounts](https://github.com/puckeditor/puck/pull/1970) |
 | quickwit-oss/quickwit | [fix: clarify aggregation shape in Swagger schema](https://github.com/quickwit-oss/quickwit/pull/7067) |
@@ -93,12 +108,16 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | sqlc-dev/sqlc | [codegen/golang: map sized SQLite types like CHAR\(255\) and BOOLEAN\(2\)](https://github.com/sqlc-dev/sqlc/pull/4727) |
 | sqlc-dev/sqlc | [compiler: resolve schema-qualified column refs in GROUP BY and ORDER BY](https://github.com/sqlc-dev/sqlc/pull/4726) |
 | sveltejs/svelte | [fix: don't count async work of an uncommitted fork in \`$effect.pending\(\)\`](https://github.com/sveltejs/svelte/pull/19703) |
+| temporalio/sdk-go | [Return an error instead of panicking when decoding binary payloads into a non-empty interface](https://github.com/temporalio/sdk-go/pull/3026) |
+| temporalio/sdk-python | [Accept int values for Double typed search attributes](https://github.com/temporalio/sdk-python/pull/2304) |
+| temporalio/sdk-typescript | [fix\(common\): don't drop the character after a lone high surrogate in TextEncoder.encode](https://github.com/temporalio/sdk-typescript/pull/2818) |
 | textgen | [Fix prefix collisions in bare tool-call names](https://github.com/oobabooga/textgen/pull/7667) |
 | traefik/traefik | [Apply more\_\* header directives before add\_header](https://github.com/traefik/traefik/pull/14428) |
 | traefik/traefik | [Trim quotes from add\_header header name](https://github.com/traefik/traefik/pull/14427) |
 | tsenart/vegeta | [attack: make -rate=infinity mean an unlimited rate](https://github.com/tsenart/vegeta/pull/773) |
 | typeorm/typeorm | [fix\(query-builder\): match quoted select alias when ordering paginated joins](https://github.com/typeorm/typeorm/pull/13141) |
 | wezterm/wezterm | [mux: measure get-pane-direction from the given pane, not the active one](https://github.com/wezterm/wezterm/pull/8478) |
+| windmill-labs/windmill | [fix\(cli\): keep colons in HEADERS env var values](https://github.com/windmill-labs/windmill/pull/13345) |
 
 </details>
 
@@ -106,7 +125,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 <!-- OSS:COUNTS:START -->
 
-*22 merged OSS PRs · 40 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
+*22 merged OSS PRs · 59 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
 
 <!-- OSS:COUNTS:END -->
 
