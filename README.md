@@ -19,6 +19,9 @@ My recent contributions focus on correctness fixes in backend libraries and AI t
 
 <!-- OSS:MERGED:START -->
 
+- **grpc-ecosystem/grpc-gateway** — [fix\(openapiv3-merge\): reject duplicate operationIds across inputs](https://github.com/grpc-ecosystem/grpc-gateway/pull/7884).
+- **python-pillow/Pillow** — [Keep the sample bit depth when reading uncompressed planar TIFFs](https://github.com/python-pillow/Pillow/pull/10943).
+- **browserslist/browserslist** — [Resolve shareable stats from the path option like extends](https://github.com/browserslist/browserslist/pull/983).
 - **alecthomas/chroma** — [fix\(lexers\): stop flagging blank lines in Bash Session output as errors](https://github.com/alecthomas/chroma/pull/1712).
 - **browserslist/browserslist** — [Show error instead of stack trace for unknown coverage region in CLI](https://github.com/browserslist/browserslist/pull/981).
 - **postcss/autoprefixer** — [Do not throw on empty flex and transition values](https://github.com/postcss/autoprefixer/pull/1605).
@@ -70,7 +73,6 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | BerriAI/litellm | [fix\(langfuse\_otel\): include default tags in OTel v2](https://github.com/BerriAI/litellm/pull/49858) |
 | biomejs/biome | [fix\(noUselessElse\): withhold the fix when else declarations would collide with the enclosing scope](https://github.com/biomejs/biome/pull/13755) |
 | briannesbitt/Carbon | [Fix locale formats printing the weekday instead of the day of the month](https://github.com/briannesbitt/Carbon/pull/3428) |
-| browserslist/browserslist | [Resolve shareable stats from the path option like extends](https://github.com/browserslist/browserslist/pull/983) |
 | Chainlit | [Apply negative-feedback filters in SQLAlchemy](https://github.com/Chainlit/chainlit/pull/3069) |
 | cloudevents/sdk-go | [fix\(event\): return an error for an unparseable dataschema or schemaurl](https://github.com/cloudevents/sdk-go/pull/1413) |
 | Crush | [Preserve UTF-8 when truncating fetched content](https://github.com/charmbracelet/crush/pull/4025) |
@@ -89,7 +91,6 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | getsentry/sentry-ruby | [fix\(baggage\): follow W3C percent-encoding and member syntax](https://github.com/getsentry/sentry-ruby/pull/3288) |
 | google/go-github | [fix!: Use cursor pagination for custom patterns](https://github.com/google/go-github/pull/4816) |
 | goreleaser/goreleaser | [fix\(github\): take changelog author name and email from the commit](https://github.com/goreleaser/goreleaser/pull/7432) |
-| grpc-ecosystem/grpc-gateway | [fix\(openapiv3-merge\): reject duplicate operationIds across inputs](https://github.com/grpc-ecosystem/grpc-gateway/pull/7884) |
 | highlightjs/highlight.js | [fix\(csharp\) keep method highlighting for nested generic and tuple return types](https://github.com/highlightjs/highlight.js/pull/4621) |
 | ianstormtaylor/slate | [Keep a 0 child in slate-hyperscript](https://github.com/ianstormtaylor/slate/pull/6449) |
 | Infisical/infisical | [fix\(secret-sync\): keep quoted values intact in Laravel Forge env file sync](https://github.com/Infisical/infisical/pull/10735) |
@@ -109,7 +110,6 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | NousResearch/hermes-agent | [fix\(tools\): treat macOS "Operation not permitted" as a skipped path in search\_files](https://github.com/NousResearch/hermes-agent/pull/169432) |
 | onyx-dot-app/onyx | [fix\(file-processing\): read the whole ONYX\_METADATA JSON when a value contains a brace](https://github.com/onyx-dot-app/onyx/pull/20067) |
 | orval-labs/orval | [fix\(fetch\): serialize bigint query values in the shared runtime](https://github.com/orval-labs/orval/pull/4809) |
-| pdm-project/pdm | [fix\(export\): strip extras with --no-extras when exporting from pyproject.toml](https://github.com/pdm-project/pdm/pull/4079) |
 | PHPMailer/PHPMailer | [Report the server's reply when it refuses the SMTP connection](https://github.com/PHPMailer/PHPMailer/pull/3432) |
 | PHPOffice/PhpSpreadsheet | [SLOPE, INTERCEPT, FORECAST, STEYX, CORREL, RSQ, COVAR: don't throw when all x or y values are equal](https://github.com/PHPOffice/PhpSpreadsheet/pull/5258) |
 | Pino | [Declare optional lastId on multistream results](https://github.com/pinojs/pino/pull/2454) |
@@ -126,7 +126,6 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | puckeditor/puck | [fix: keep children of &lt;Puck&gt; mounted when the preview mounts](https://github.com/puckeditor/puck/pull/1970) |
 | PyCQA/isort | [Keep a noqa parenthesized import whole when floating imports to top](https://github.com/PyCQA/isort/pull/2887) |
 | Pylons/pyramid | [Skip empty sequence values in urlencode without a stray separator](https://github.com/Pylons/pyramid/pull/3890) |
-| python-pillow/Pillow | [Keep the sample bit depth when reading uncompressed planar TIFFs](https://github.com/python-pillow/Pillow/pull/10943) |
 | python-telegram-bot/python-telegram-bot | [Don't escape text inside entities in Markdown V1 output](https://github.com/python-telegram-bot/python-telegram-bot/pull/5464) |
 | python/typeshed | [\[croniter\] Accept str hash\_id in expand and is\_valid](https://github.com/python/typeshed/pull/17271) |
 | quickwit-oss/quickwit | [fix: clarify aggregation shape in Swagger schema](https://github.com/quickwit-oss/quickwit/pull/7067) |
@@ -168,7 +167,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 <!-- OSS:COUNTS:START -->
 
-*25 merged OSS PRs · 99 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
+*28 merged OSS PRs · 95 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
 
 <!-- OSS:COUNTS:END -->
 
