@@ -19,6 +19,16 @@ My recent contributions focus on correctness fixes in backend libraries and AI t
 
 <!-- OSS:MERGED:START -->
 
+- **orval-labs/orval** — [fix\(fetch\): serialize bigint query values in the shared runtime](https://github.com/orval-labs/orval/pull/4809).
+- **thephpleague/commonmark** — [End a table at a line with only an HTML tag](https://github.com/thephpleague/commonmark/pull/1232).
+- **twigphp/Twig** — [Fix the Elvis operator reading attributes twice](https://github.com/twigphp/Twig/pull/5109).
+- **securego/gosec** — [fix\(G104\): match each call to its own operand in multi-value assignments](https://github.com/securego/gosec/pull/1898).
+- **securego/gosec** — [fix\(G107\): check where the URL variable is declared, not its name](https://github.com/securego/gosec/pull/1899).
+- **solidjs/solid** — [fix\(html\): namespace static xlink: and xml: attributes on SVG elements](https://github.com/solidjs/solid/pull/5498).
+- **zauberzeug/nicegui** — [Fix from\_pandas for categorical columns of intervals and dates](https://github.com/zauberzeug/nicegui/pull/6635).
+- **postcss/autoprefixer** — [Do not add -moz- break properties for KaiOS](https://github.com/postcss/autoprefixer/pull/1607).
+- **urwid/urwid** — [Fix Edit with a bytes caption and a mask raising TypeError](https://github.com/urwid/urwid/pull/1927).
+- **windmill-labs/windmill** — [fix\(cli\): keep colons in HEADERS env var values](https://github.com/windmill-labs/windmill/pull/13345).
 - **grpc-ecosystem/grpc-gateway** — [fix\(openapiv3-merge\): reject duplicate operationIds across inputs](https://github.com/grpc-ecosystem/grpc-gateway/pull/7884).
 - **python-pillow/Pillow** — [Keep the sample bit depth when reading uncompressed planar TIFFs](https://github.com/python-pillow/Pillow/pull/10943).
 - **browserslist/browserslist** — [Resolve shareable stats from the path option like extends](https://github.com/browserslist/browserslist/pull/983).
@@ -72,8 +82,10 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | Axios | [Preserve nested Buffer paths in URL-encoded forms](https://github.com/axios/axios/pull/11290) |
 | BerriAI/litellm | [fix\(langfuse\_otel\): include default tags in OTel v2](https://github.com/BerriAI/litellm/pull/49858) |
 | biomejs/biome | [fix\(noUselessElse\): withhold the fix when else declarations would collide with the enclosing scope](https://github.com/biomejs/biome/pull/13755) |
+| bombshell-dev/clack | [fix\(core\): keep astral characters whole under the text and autocomplete cursor](https://github.com/bombshell-dev/clack/pull/669) |
 | briannesbitt/Carbon | [Fix locale formats printing the weekday instead of the day of the month](https://github.com/briannesbitt/Carbon/pull/3428) |
 | Chainlit | [Apply negative-feedback filters in SQLAlchemy](https://github.com/Chainlit/chainlit/pull/3069) |
+| charmbracelet/bubbletea | [fix: align Every with the local clock, not UTC](https://github.com/charmbracelet/bubbletea/pull/1953) |
 | cloudevents/sdk-go | [fix\(event\): return an error for an unparseable dataschema or schemaurl](https://github.com/cloudevents/sdk-go/pull/1413) |
 | Crush | [Preserve UTF-8 when truncating fetched content](https://github.com/charmbracelet/crush/pull/4025) |
 | dagger/dagger | [filesync: ignore umask write bits in stat hashes](https://github.com/dagger/dagger/pull/15308) |
@@ -81,6 +93,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | denoland/deno | [fix\(core\): unlock ArenaSharedAtomic after failed allocation](https://github.com/denoland/deno/pull/37247) |
 | django-oauth/django-oauth-toolkit | [fix\(validators\): match the Basic authentication scheme case-insensitively](https://github.com/django-oauth/django-oauth-toolkit/pull/2008) |
 | Drizzle | [Preserve stack traces for unknown CLI errors](https://github.com/drizzle-team/drizzle-orm/pull/5910) |
+| dromara/carbon | [fix\(lang\): use the dative after "vor" and "in" in German](https://github.com/dromara/carbon/pull/437) |
 | eternnoir/pyTelegramBotAPI | [Store the state name in StatePickleStorage.set\_state](https://github.com/eternnoir/pyTelegramBotAPI/pull/2669) |
 | fastify/light-my-request | [fix: split a string payload by bytes, not by UTF-16 code unit](https://github.com/fastify/light-my-request/pull/429) |
 | fern-api/fern | [fix\(cli\): keep inline OpenAPI types from replacing a same-named component schema](https://github.com/fern-api/fern/pull/19007) |
@@ -89,19 +102,24 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | getlago/lago-ruby-client | [fix: keep the api\_url path prefix on endpoints outside the resource path](https://github.com/getlago/lago-ruby-client/pull/404) |
 | getsentry/sentry-php | [fix\(dsn\): Reject DSNs without a project ID](https://github.com/getsentry/sentry-php/pull/2533) |
 | getsentry/sentry-ruby | [fix\(baggage\): follow W3C percent-encoding and member syntax](https://github.com/getsentry/sentry-ruby/pull/3288) |
+| gitpython-developers/GitPython | [fix\(refs\): ignore \`log.showSignature\` when reading reflogs](https://github.com/gitpython-developers/GitPython/pull/2391) |
 | google/go-github | [fix!: Use cursor pagination for custom patterns](https://github.com/google/go-github/pull/4816) |
 | goreleaser/goreleaser | [fix\(github\): take changelog author name and email from the commit](https://github.com/goreleaser/goreleaser/pull/7432) |
 | highlightjs/highlight.js | [fix\(csharp\) keep method highlighting for nested generic and tuple return types](https://github.com/highlightjs/highlight.js/pull/4621) |
 | ianstormtaylor/slate | [Keep a 0 child in slate-hyperscript](https://github.com/ianstormtaylor/slate/pull/6449) |
 | Infisical/infisical | [fix\(secret-sync\): keep quoted values intact in Laravel Forge env file sync](https://github.com/Infisical/infisical/pull/10735) |
+| Inquirer | [fix\(@inquirer/core\): keep typed trailing spaces on the prompt line](https://github.com/SBoudrias/Inquirer.js/pull/2566) |
 | ipfs/kubo | [fix\(autotls\): apply Addresses.NoAnnounce to AutoTLS short addresses](https://github.com/ipfs/kubo/pull/11511) |
 | johnkerl/miller | [Overflow to float for \`MinInt64 + MinInt64\` and \`0 - MinInt64\`](https://github.com/johnkerl/miller/pull/2453) |
 | kevin1024/vcrpy | [Keep the brackets of IPv6 hosts in recorded request URIs](https://github.com/kevin1024/vcrpy/pull/1145) |
+| koajs/koa | [fix\(context\): do not crash when inspecting app.context](https://github.com/koajs/koa/pull/2130) |
 | LangChain.js | [Keep scalar OpenAI response metadata consistent across chunks](https://github.com/langchain-ai/langchainjs/pull/11084) |
 | LangChain.js | [Handle Anthropic web-fetch results in streaming and serialization](https://github.com/langchain-ai/langchainjs/pull/11064) |
 | langwatch/langwatch | [fix\(python-sdk\): end the LLM span when an async OpenAI request fails](https://github.com/langwatch/langwatch/pull/10763) |
 | LlamaIndex | [Handle empty keyword-table node IDs](https://github.com/run-llama/llama_index/pull/23360) |
+| MCO | [fix\(codex\): report unfinished turns as failed](https://github.com/mco-org/mco/pull/137) |
 | microsoft/TypeChat | [fix\(zod\): emit native enum values without reverse mappings](https://github.com/microsoft/TypeChat/pull/577) |
+| mikefarah/yq | [Keep XML text when +content is a sequence](https://github.com/mikefarah/yq/pull/3056) |
 | minio/minio-go | [fix: reset the trailing checksum when a request is retried](https://github.com/minio/minio-go/pull/2386) |
 | mobile-dev-inc/Maestro | [fix\(web\): retry reading the window size instead of crashing on a null](https://github.com/mobile-dev-inc/Maestro/pull/3847) |
 | mobxjs/mobx | [fix\(eslint-plugin-mobx\): match quoted and computed literal keys in exhaustive-make-observable](https://github.com/mobxjs/mobx/pull/4812) |
@@ -109,7 +127,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | nats-io/nats.go | [\[FIXED\] Expand the seed file path in UserCredentials](https://github.com/nats-io/nats.go/pull/2329) |
 | NousResearch/hermes-agent | [fix\(tools\): treat macOS "Operation not permitted" as a skipped path in search\_files](https://github.com/NousResearch/hermes-agent/pull/169432) |
 | onyx-dot-app/onyx | [fix\(file-processing\): read the whole ONYX\_METADATA JSON when a value contains a brace](https://github.com/onyx-dot-app/onyx/pull/20067) |
-| orval-labs/orval | [fix\(fetch\): serialize bigint query values in the shared runtime](https://github.com/orval-labs/orval/pull/4809) |
+| open-cli-tools/concurrently | [fix: fall back to the default color for invalid rgb\(\) and ansi256\(\) arguments](https://github.com/open-cli-tools/concurrently/pull/704) |
 | PHPMailer/PHPMailer | [Report the server's reply when it refuses the SMTP connection](https://github.com/PHPMailer/PHPMailer/pull/3432) |
 | PHPOffice/PhpSpreadsheet | [SLOPE, INTERCEPT, FORECAST, STEYX, CORREL, RSQ, COVAR: don't throw when all x or y values are equal](https://github.com/PHPOffice/PhpSpreadsheet/pull/5258) |
 | Pino | [Declare optional lastId on multistream results](https://github.com/pinojs/pino/pull/2454) |
@@ -126,21 +144,20 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | puckeditor/puck | [fix: keep children of &lt;Puck&gt; mounted when the preview mounts](https://github.com/puckeditor/puck/pull/1970) |
 | PyCQA/isort | [Keep a noqa parenthesized import whole when floating imports to top](https://github.com/PyCQA/isort/pull/2887) |
 | Pylons/pyramid | [Skip empty sequence values in urlencode without a stray separator](https://github.com/Pylons/pyramid/pull/3890) |
+| pypa/pipx | [🐛 fix\(script\): accept a single script in inject and run --spec](https://github.com/pypa/pipx/pull/2802) |
 | python-telegram-bot/python-telegram-bot | [Don't escape text inside entities in Markdown V1 output](https://github.com/python-telegram-bot/python-telegram-bot/pull/5464) |
 | python/typeshed | [\[croniter\] Accept str hash\_id in expand and is\_valid](https://github.com/python/typeshed/pull/17271) |
 | quickwit-oss/quickwit | [fix: clarify aggregation shape in Swagger schema](https://github.com/quickwit-oss/quickwit/pull/7067) |
 | react-hook-form/resolvers | [fix: keep nested field errors when an object-level error follows them](https://github.com/react-hook-form/resolvers/pull/931) |
 | recharts/recharts | [fix\(Label\): size labels of negative bars with the absolute bar size](https://github.com/recharts/recharts/pull/8661) |
 | rollup/plugins | [fix\(pluginutils\): keep a \_\_proto\_\_ key as an own property in dataToEsm](https://github.com/rollup/plugins/pull/2086) |
-| securego/gosec | [fix\(G107\): check where the URL variable is declared, not its name](https://github.com/securego/gosec/pull/1899) |
-| securego/gosec | [fix\(G104\): match each call to its own operand in multi-value assignments](https://github.com/securego/gosec/pull/1898) |
 | Seldaek/monolog | [Fix RedactingFormatter missing secrets HtmlFormatter json-encodes and then html-escapes](https://github.com/Seldaek/monolog/pull/2151) |
 | slack-go/slack | [fix\(socketmode\): keep the request on undecodable payloads](https://github.com/slack-go/slack/pull/1796) |
-| solidjs/solid | [fix\(html\): namespace static xlink: and xml: attributes on SVG elements](https://github.com/solidjs/solid/pull/5498) |
 | sqlc-dev/sqlc | [compiler: register CTEs declared inside subqueries and other CTEs](https://github.com/sqlc-dev/sqlc/pull/4749) |
 | sqlc-dev/sqlc | [catalog: skip LIKE columns already added by INHERITS](https://github.com/sqlc-dev/sqlc/pull/4748) |
 | sqlc-dev/sqlc | [codegen/golang: map sized SQLite types like CHAR\(255\) and BOOLEAN\(2\)](https://github.com/sqlc-dev/sqlc/pull/4727) |
 | sqlc-dev/sqlc | [compiler: resolve schema-qualified column refs in GROUP BY and ORDER BY](https://github.com/sqlc-dev/sqlc/pull/4726) |
+| statelyai/xstate | [fix\(store\): compare undefined atom values instead of always notifying](https://github.com/statelyai/xstate/pull/6071) |
 | sveltejs/svelte | [fix: don't count async work of an uncommitted fork in \`$effect.pending\(\)\`](https://github.com/sveltejs/svelte/pull/19703) |
 | symfony/symfony | [\[Serializer\] Encode lists of comments in XmlEncoder](https://github.com/symfony/symfony/pull/69840) |
 | temporalio/sdk-go | [Return an error instead of panicking when decoding binary payloads into a non-empty interface](https://github.com/temporalio/sdk-go/pull/3026) |
@@ -151,15 +168,13 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | traefik/traefik | [Apply more\_\* header directives before add\_header](https://github.com/traefik/traefik/pull/14428) |
 | traefik/traefik | [Trim quotes from add\_header header name](https://github.com/traefik/traefik/pull/14427) |
 | tsenart/vegeta | [attack: make -rate=infinity mean an unlimited rate](https://github.com/tsenart/vegeta/pull/773) |
-| twigphp/Twig | [Fix the Elvis operator reading attributes twice](https://github.com/twigphp/Twig/pull/5109) |
 | typeorm/typeorm | [fix\(query-builder\): match quoted select alias when ordering paginated joins](https://github.com/typeorm/typeorm/pull/13141) |
-| urwid/urwid | [Fix Edit with a bytes caption and a mask raising TypeError](https://github.com/urwid/urwid/pull/1927) |
+| vacanza/holidays | [Update \`HolidaySum\`: keep operands' categories](https://github.com/vacanza/holidays/pull/4750) |
 | valyala/fasthttp | [fix\(fasthttpproxy\): dial localhost directly with a proxy from the environment](https://github.com/valyala/fasthttp/pull/2722) |
 | vektra/mockery | [fix: keep a lone pointer-constrained type parameter from parsing as an array](https://github.com/vektra/mockery/pull/1239) |
 | vektra/mockery | [fix\(testify\): avoid name collision between Run callback and package named run](https://github.com/vektra/mockery/pull/1238) |
+| vimeo/psalm | [fix\(array\_slice\): renumber the int keys of an array that has string keys too](https://github.com/vimeo/psalm/pull/17824) |
 | wezterm/wezterm | [mux: measure get-pane-direction from the given pane, not the active one](https://github.com/wezterm/wezterm/pull/8478) |
-| windmill-labs/windmill | [fix\(cli\): keep colons in HEADERS env var values](https://github.com/windmill-labs/windmill/pull/13345) |
-| zauberzeug/nicegui | [Fix from\_pandas for categorical columns of intervals and dates](https://github.com/zauberzeug/nicegui/pull/6635) |
 
 </details>
 
@@ -167,7 +182,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 <!-- OSS:COUNTS:START -->
 
-*28 merged OSS PRs · 95 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
+*38 merged OSS PRs · 100 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
 
 <!-- OSS:COUNTS:END -->
 
