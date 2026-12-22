@@ -19,6 +19,7 @@ My recent contributions focus on correctness fixes in backend libraries and AI t
 
 <!-- OSS:MERGED:START -->
 
+- **psf/black** — [Don't add trailing whitespace to empty type comments](https://github.com/psf/black/pull/5911).
 - **ianstormtaylor/slate** — [Keep a 0 child in slate-hyperscript](https://github.com/ianstormtaylor/slate/pull/6449).
 - **briannesbitt/Carbon** — [Fix locale formats printing the weekday instead of the day of the month](https://github.com/briannesbitt/Carbon/pull/3428).
 - **temporalio/sdk-go** — [Return an error instead of panicking when decoding binary payloads into a non-empty interface](https://github.com/temporalio/sdk-go/pull/3026).
@@ -142,7 +143,6 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | PostHog/posthog-python | [fix\(flags\): reject non-ASCII digits in semver values](https://github.com/PostHog/posthog-python/pull/1414) |
 | PostHog/posthog-ruby | [fix\(flags\): treat a semver that starts with - or + as invalid instead of raising NoMethodError](https://github.com/PostHog/posthog-ruby/pull/455) |
 | prettier/prettier | [Fix HTML indentation in markdown task list items](https://github.com/prettier/prettier/pull/20659) |
-| psf/black | [Don't add trailing whitespace to empty type comments](https://github.com/psf/black/pull/5911) |
 | puckeditor/puck | [fix: keep children of &lt;Puck&gt; mounted when the preview mounts](https://github.com/puckeditor/puck/pull/1970) |
 | PyCQA/isort | [Keep a noqa parenthesized import whole when floating imports to top](https://github.com/PyCQA/isort/pull/2887) |
 | Pylons/pyramid | [Skip empty sequence values in urlencode without a stray separator](https://github.com/Pylons/pyramid/pull/3890) |
@@ -182,7 +182,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 <!-- OSS:COUNTS:START -->
 
-*47 merged OSS PRs · 91 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
+*48 merged OSS PRs · 90 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
 
 <!-- OSS:COUNTS:END -->
 
