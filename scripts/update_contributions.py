@@ -1,4 +1,4 @@
-"""Refresh public OSS PRs without changing the hand-written profile sections."""
+"""Refresh the merged-PR regions of the profile without changing the hand-written sections."""
 
 from __future__ import annotations
 
@@ -13,12 +13,12 @@ import re
 import sys
 import time
 from urllib.error import HTTPError
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
 
 ROOT = Path(__file__).resolve().parent.parent
-BLOCKS = ("MERGED", "PENDING", "COUNTS")
+BLOCKS = ("COUNTS", "PROJECTS")
 PR_URL = re.compile(r"https://github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)/pull/([1-9][0-9]*)\b")
 
 
@@ -61,6 +61,8 @@ class PullRequest:
     title: str
     state: str
     merged_at: str | None = None
+    language: str | None = None
+    stars: int = 0
 
     @property
     def url(self):
@@ -133,7 +135,8 @@ def collect_pull_requests(api, owner, readme):
         state = "merged" if pr["merged_at"] else pr["state"]
         if state not in ("open", "closed", "merged"):
             raise ValueError("Unexpected pull-request state")
-        prs.append(PullRequest(repo["full_name"], pr["number"], pr["title"], state, pr["merged_at"]))
+        prs.append(PullRequest(repo["full_name"], pr["number"], pr["title"], state, pr["merged_at"],
+                               repo.get("language"), repo.get("stargazers_count", 0)))
     return prs
 
 
@@ -142,38 +145,55 @@ def markdown_text(value):
     return re.sub(r"([\\`*_{}\[\]()|])", r"\\\1", value)
 
 
+def search_url(path, query):
+    return f"https://github.com/{path}?q={quote(query)}"
+
+
+def plural(count, noun):
+    return f"{count} {noun}" + ("" if count == 1 else "s")
+
+
+def by_project(prs):
+    """Group merged PRs by repository, best-known repositories first."""
+    projects = {}
+    for pr in prs:
+        projects.setdefault(pr.repository, []).append(pr)
+    # Stars are compared in steps of 5,000 so daily drift does not reorder the list.
+    return sorted(projects.items(), key=lambda item: (-(item[1][0].stars // 5000), item[0].casefold()))
+
+
 def render(readme, prs, config):
     managed_contents(readme)
+    owner = config["owner"]
     aliases = config.get("repositories", {})
-    descriptions = config.get("descriptions", {})
+    language_names = config.get("languages", {})
 
-    def project(pr):
-        return markdown_text(aliases.get(pr.repository, pr.repository))
-
-    def description(pr):
-        return markdown_text(descriptions.get(pr.url, pr.title))
+    def project_name(repository):
+        return markdown_text(aliases.get(repository, repository.split("/")[1]))
 
     merged = sorted((pr for pr in prs if pr.state == "merged"),
                     key=lambda pr: (pr.merged_at or "", pr.url), reverse=True)
-    pending = sorted((pr for pr in prs if pr.state == "open"),
-                     key=lambda pr: (project(pr).casefold(), -pr.number))
-    merged_text = "\n".join(
-        f"- **{project(pr)}** — [{description(pr)}]({pr.url})." for pr in merged
-    ) or "No merged public OSS pull requests yet."
-    if pending:
-        pending_text = "\n".join([
-            "<details>", "<summary>View the open pull requests</summary>", "",
-            "| Project | Contribution |", "| --- | --- |",
-            *[f"| {project(pr)} | [{description(pr)}]({pr.url}) |" for pr in pending],
-            "", "</details>",
-        ])
-    else:
-        pending_text = "No open public OSS pull requests at the moment."
+    projects = by_project(merged)
+
+    groups = {}
+    for repository, items in projects:
+        language = items[0].language or "Other"
+        # One PR links straight to it; several link to the filtered list in that repository.
+        url = items[0].url if len(items) == 1 else search_url(
+            f"{repository}/pulls", f"is:pr is:merged author:{owner}")
+        count = f" ×{len(items)}" if len(items) > 1 else ""
+        groups.setdefault(language_names.get(language, language), []).append(
+            f"[{project_name(repository)}]({url}){count}")
+    rows = sorted(groups.items(), key=lambda item: (-len(item[1]), item[0]))
+
+    merged_url = search_url("pulls", f"is:pr is:merged author:{owner} -user:{owner}")
     contents = {
-        "MERGED": merged_text,
-        "PENDING": pending_text,
-        "COUNTS": f"*{len(merged)} merged OSS PRs · {len(pending)} open. "
-                  "Lists refresh hourly from GitHub; personal project PRs are excluded.*",
+        "COUNTS": f"**[{plural(len(merged), 'pull request')} merged]({merged_url})** into "
+                  f"{plural(len(projects), 'project')}.",
+        "PROJECTS": "\n".join([
+            "| Written in | Projects |", "| :-- | :-- |",
+            *[f"| **{markdown_text(name)}** | {' · '.join(links)} |" for name, links in rows],
+        ]) if rows else "No merged public pull requests yet.",
     }
     updated = readme
     for name, text in contents.items():

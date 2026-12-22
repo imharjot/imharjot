@@ -5,16 +5,22 @@ from **Actions → Update OSS contributions → Run workflow**. GitHub schedules
 delayed, so this is a periodic refresh rather than an instant merge webhook.
 
 The workflow discovers public PRs authored by `imharjot`, then reads each PR's
-current status directly. A merged PR moves from pending to merged; a PR closed
-without merging leaves pending; a reopened PR returns to pending. New public OSS
-PRs are discovered automatically. Repositories owned by `imharjot` and private
-repositories are excluded.
+current status directly. Repositories owned by `imharjot` and private repositories
+are excluded.
 
-Only the three `OSS:MERGED`, `OSS:PENDING`, and `OSS:COUNTS` marker regions in
-`README.md` are generated. The backend story, projects, contact information and
-Instructor's separate upstream-incorporation credit remain hand-written. Keep the
-markers intact. Friendly names and short descriptions can be edited in
-`contributions.json`; new PRs use GitHub's repository name and PR title by default.
+Two marker regions in `README.md` are generated. Everything else is hand-written.
+
+| Region | Content |
+| --- | --- |
+| `OSS:COUNTS` | Merged pull requests and projects, linked to the GitHub search |
+| `OSS:PROJECTS` | Every project with a merged PR, grouped by the repository's main language |
+
+Keep the markers intact. `contributions.json` holds friendly project names and which
+languages share a row. A new project uses its repository name by default.
+
+The film at the top is a pre-rendered file in `assets/`: `zoom.avif`, a smaller
+`zoom-small.avif` for phones, and `zoom-still.webp` for reduced motion or browsers
+without AVIF. The hourly refresh never changes them.
 
 The updater uses the built-in, repository-scoped `GITHUB_TOKEN`. No personal token
 or additional secret is needed. Automatic updates are committed by GitHub Actions.

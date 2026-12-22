@@ -6,16 +6,11 @@ from update_contributions import collect_pull_requests, managed_contents, publis
 
 
 README = """Backend story: protect unique inventory.
-### Merged contributions
-<!-- OSS:MERGED:START -->
-<!-- OSS:MERGED:END -->
-### Incorporated upstream
-Manual credit: https://github.com/example/instructor/pull/999
-### Pending contributions
-<!-- OSS:PENDING:START -->
-<!-- OSS:PENDING:END -->
 <!-- OSS:COUNTS:START -->
 <!-- OSS:COUNTS:END -->
+<!-- OSS:PROJECTS:START -->
+<!-- OSS:PROJECTS:END -->
+Manual credit: https://github.com/example/instructor/pull/999
 Contact and personal projects stay here.
 """
 CONFIG = {"owner": "imharjot"}
@@ -49,23 +44,37 @@ class Catalog:
 
 
 class ContributionTests(unittest.TestCase):
-    def test_merge_moves_pr_out_of_pending(self):
+    def test_merge_adds_the_pr_and_updates_the_counts(self):
         before = render(README, [PullRequest("example/library", 1, "Fix", "open")], CONFIG)
-        after = render(before, [PullRequest("example/library", 1, "Fix", "merged", "2026-10-22")], CONFIG)
+        self.assertNotIn("/pull/1)", before)
+        self.assertIn("[0 pull requests merged]", managed_contents(before)["COUNTS"])
+        after = render(before, [PullRequest("example/library", 1, "Fix", "merged", "2026-10-22", "Go")], CONFIG)
         regions = managed_contents(after)
-        self.assertIn("/pull/1", regions["MERGED"])
-        self.assertNotIn("/pull/1", regions["PENDING"])
-        self.assertIn("1 merged OSS PRs · 0 open", regions["COUNTS"])
+        self.assertIn("/pull/1)", regions["PROJECTS"])
+        self.assertIn("[1 pull request merged]", regions["COUNTS"])
 
     def test_closed_without_merge_is_not_a_merged_contribution(self):
         after = render(README, [PullRequest("example/library", 1, "Fix", "closed")], CONFIG)
-        self.assertNotIn("/pull/1", after)
-        self.assertIn("0 merged OSS PRs · 0 open", after)
+        self.assertNotIn("/pull/1)", after)
+        self.assertIn("[0 pull requests merged]", after)
 
-    def test_reopened_pr_returns_to_pending(self):
-        closed = render(README, [PullRequest("example/library", 1, "Fix", "closed")], CONFIG)
-        reopened = render(closed, [PullRequest("example/library", 1, "Fix", "open")], CONFIG)
-        self.assertIn("/pull/1", managed_contents(reopened)["PENDING"])
+    def test_projects_are_grouped_by_language_with_the_largest_group_first(self):
+        prs = [PullRequest("a/one", 1, "Fix", "merged", "2026-10-01", "PHP", 90000),
+               PullRequest("b/two", 1, "Fix", "merged", "2026-10-02", "TypeScript", 100),
+               PullRequest("c/three", 1, "Fix", "merged", "2026-10-03", "JavaScript", 30000),
+               PullRequest("d/four", 1, "Fix", "merged", "2026-10-04", None)]
+        config = {**CONFIG, "languages": {"TypeScript": "JS", "JavaScript": "JS"}}
+        table = managed_contents(render(README, prs, config))["PROJECTS"]
+        self.assertLess(table.index("**JS**"), table.index("**Other**"))
+        self.assertLess(table.index("**Other**"), table.index("**PHP**"))
+        self.assertLess(table.index("[three]"), table.index("[two]"))
+
+    def test_several_prs_in_one_project_share_one_entry(self):
+        prs = [PullRequest("example/library", n, "Fix", "merged", f"2026-10-0{n}", "Go") for n in (1, 2)]
+        regions = managed_contents(render(README, prs, CONFIG))
+        self.assertEqual(regions["PROJECTS"].count("[library]"), 1)
+        self.assertIn("×2", regions["PROJECTS"])
+        self.assertIn("into 1 project.", regions["COUNTS"])
 
     def test_manual_text_and_upstream_credit_are_unchanged(self):
         updated = render(README, [PullRequest("example/library", 1, "Fix", "open")], CONFIG)
@@ -76,7 +85,7 @@ class ContributionTests(unittest.TestCase):
                 text = text[:first] + text[last:]
             return text
         self.assertEqual(without_generated(updated), without_generated(README))
-        self.assertNotIn("999", managed_contents(updated)["MERGED"])
+        self.assertFalse(any("999" in text for text in managed_contents(updated).values()))
 
     def test_identical_data_produces_no_change(self):
         prs = [PullRequest("example/library", 1, "Fix", "open")]
@@ -84,23 +93,21 @@ class ContributionTests(unittest.TestCase):
         self.assertEqual(render(once, prs, CONFIG), once)
 
     def test_missing_duplicate_reversed_or_overlapping_markers_fail(self):
-        variants = [README.replace("<!-- OSS:MERGED:END -->", ""),
-                    README + "<!-- OSS:PENDING:START -->",
-                    README.replace("<!-- OSS:MERGED:START -->", "TEMP")
-                          .replace("<!-- OSS:MERGED:END -->", "<!-- OSS:MERGED:START -->")
-                          .replace("TEMP", "<!-- OSS:MERGED:END -->"),
-                    README.replace("<!-- OSS:MERGED:END -->", "") + "<!-- OSS:MERGED:END -->"]
+        variants = [README.replace("<!-- OSS:COUNTS:END -->", ""),
+                    README + "<!-- OSS:PROJECTS:START -->",
+                    README.replace("<!-- OSS:COUNTS:START -->", "TEMP")
+                          .replace("<!-- OSS:COUNTS:END -->", "<!-- OSS:COUNTS:START -->")
+                          .replace("TEMP", "<!-- OSS:COUNTS:END -->"),
+                    README.replace("<!-- OSS:COUNTS:END -->", "") + "<!-- OSS:COUNTS:END -->"]
         for text in variants:
             with self.subTest(text=text), self.assertRaises(ValueError):
                 render(text, [], CONFIG)
 
-    def test_untrusted_titles_cannot_add_html_links_or_table_rows(self):
-        title = '<img src=x> [click](https://evil.example)\n| another row'
-        updated = render(README, [PullRequest("example/library", 1, title, "open")], CONFIG)
+    def test_untrusted_language_names_cannot_add_html_or_table_cells(self):
+        updated = render(README, [PullRequest("example/library", 1, "Fix", "merged", "2026-10-22",
+                                              '<img src=x> | [click](https://evil.example)')], CONFIG)
         self.assertNotIn("<img", updated)
-        self.assertIn("&lt;img src=x&gt;", updated)
-        self.assertIn(r"\[click\]\(https://evil.example\)", updated)
-        self.assertIn(r"\| another row", updated)
+        self.assertIn(r"\| \[click\]\(https://evil.example\)", updated)
 
     def test_all_search_pages_are_fetched_and_pr_state_is_authoritative(self):
         api = Catalog([raw_pr(number=n, state="closed", merged_at="2026-10-22") for n in range(1, 102)])
@@ -111,7 +118,7 @@ class ContributionTests(unittest.TestCase):
         self.assertTrue(any("pulls/101" in p for p in api.calls))
 
     def test_known_pr_is_checked_even_if_temporarily_missing_from_search(self):
-        readme = render(README, [PullRequest("example/library", 1, "Fix", "open")], CONFIG)
+        readme = render(README, [PullRequest("example/library", 1, "Fix", "merged", "2026-10-22")], CONFIG)
         class MissingFromSearch(Catalog):
             def request(self, path):
                 if path.startswith("search/issues?"):
@@ -134,7 +141,7 @@ class ContributionTests(unittest.TestCase):
         self.assertEqual([p.repository for p in prs], ["example/library"])
 
     def test_case_differences_do_not_double_count_existing_links(self):
-        readme = render(README, [PullRequest("Example/Library", 1, "Fix", "open")], CONFIG)
+        readme = render(README, [PullRequest("Example/Library", 1, "Fix", "merged", "2026-10-22")], CONFIG)
         prs = collect_pull_requests(Catalog([raw_pr()]), "imharjot", readme)
         self.assertEqual(len(prs), 1)
 
