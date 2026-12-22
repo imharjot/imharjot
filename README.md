@@ -19,6 +19,7 @@ My recent contributions focus on correctness fixes in backend libraries and AI t
 
 <!-- OSS:MERGED:START -->
 
+- **postcss/postcss** — [Remove props and string arrays from NewChild type](https://github.com/postcss/postcss/pull/2236).
 - **psf/black** — [Don't add trailing whitespace to empty type comments](https://github.com/psf/black/pull/5911).
 - **ianstormtaylor/slate** — [Keep a 0 child in slate-hyperscript](https://github.com/ianstormtaylor/slate/pull/6449).
 - **briannesbitt/Carbon** — [Fix locale formats printing the weekday instead of the day of the month](https://github.com/briannesbitt/Carbon/pull/3428).
@@ -137,7 +138,6 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | Pino | [Declare optional lastId on multistream results](https://github.com/pinojs/pino/pull/2454) |
 | Pino serializers | [Serialize both branches of SuppressedError](https://github.com/pinojs/pino-std-serializers/pull/207) |
 | pmndrs/react-spring | [fix: apply the final frame to the DOM before onRest](https://github.com/pmndrs/react-spring/pull/2707) |
-| postcss/postcss | [Remove props and string arrays from NewChild type](https://github.com/postcss/postcss/pull/2236) |
 | PostHog/posthog-android | [fix\(server\): clamp relative flag dates per month step and reject non-ASCII wildcard digits](https://github.com/PostHog/posthog-android/pull/1088) |
 | PostHog/posthog-go | [fix\(flags\): don't read Go-only number spellings as numbers in local comparisons](https://github.com/PostHog/posthog-go/pull/545) |
 | PostHog/posthog-python | [fix\(flags\): reject non-ASCII digits in semver values](https://github.com/PostHog/posthog-python/pull/1414) |
@@ -150,7 +150,6 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | python-telegram-bot/python-telegram-bot | [Don't escape text inside entities in Markdown V1 output](https://github.com/python-telegram-bot/python-telegram-bot/pull/5464) |
 | python/typeshed | [\[croniter\] Accept str hash\_id in expand and is\_valid](https://github.com/python/typeshed/pull/17271) |
 | quickwit-oss/quickwit | [fix: clarify aggregation shape in Swagger schema](https://github.com/quickwit-oss/quickwit/pull/7067) |
-| react-hook-form/resolvers | [fix: keep nested field errors when an object-level error follows them](https://github.com/react-hook-form/resolvers/pull/931) |
 | recharts/recharts | [fix\(Label\): size labels of negative bars with the absolute bar size](https://github.com/recharts/recharts/pull/8661) |
 | rollup/plugins | [fix\(pluginutils\): keep a \_\_proto\_\_ key as an own property in dataToEsm](https://github.com/rollup/plugins/pull/2086) |
 | Seldaek/monolog | [Fix RedactingFormatter missing secrets HtmlFormatter json-encodes and then html-escapes](https://github.com/Seldaek/monolog/pull/2151) |
@@ -169,6 +168,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 | traefik/traefik | [Apply more\_\* header directives before add\_header](https://github.com/traefik/traefik/pull/14428) |
 | traefik/traefik | [Trim quotes from add\_header header name](https://github.com/traefik/traefik/pull/14427) |
 | tsenart/vegeta | [attack: make -rate=infinity mean an unlimited rate](https://github.com/tsenart/vegeta/pull/773) |
+| twigphp/Twig | [Fix sequence destructuring of arrays whose keys are not sequential](https://github.com/twigphp/Twig/pull/5114) |
 | typeorm/typeorm | [fix\(query-builder\): match quoted select alias when ordering paginated joins](https://github.com/typeorm/typeorm/pull/13141) |
 | vacanza/holidays | [Update \`HolidaySum\`: keep operands' categories](https://github.com/vacanza/holidays/pull/4750) |
 | valyala/fasthttp | [fix\(fasthttpproxy\): dial localhost directly with a proxy from the environment](https://github.com/valyala/fasthttp/pull/2722) |
@@ -182,7 +182,7 @@ These PRs are still open. Some are awaiting review or approval for CI to run.
 
 <!-- OSS:COUNTS:START -->
 
-*48 merged OSS PRs · 90 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
+*49 merged OSS PRs · 89 open. Lists refresh hourly from GitHub; personal project PRs are excluded.*
 
 <!-- OSS:COUNTS:END -->
 
