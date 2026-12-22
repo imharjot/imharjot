@@ -2,18 +2,24 @@ import base64
 import unittest
 from urllib.parse import parse_qs, urlparse
 
-from update_contributions import collect_pull_requests, managed_contents, publish, PullRequest, render
+from update_contributions import collect_pull_requests, kind_of, managed_contents, publish, PullRequest, render
 
 
 README = """Backend story: protect unique inventory.
 <!-- OSS:COUNTS:START -->
 <!-- OSS:COUNTS:END -->
+<!-- OSS:KINDS:START -->
+<!-- OSS:KINDS:END -->
 <!-- OSS:PROJECTS:START -->
 <!-- OSS:PROJECTS:END -->
 Manual credit: https://github.com/example/instructor/pull/999
 Contact and personal projects stay here.
 """
 CONFIG = {"owner": "imharjot"}
+KINDS = {**CONFIG, "default_kind": "Wrong results", "kinds": [
+    {"name": "Crashes", "title": r"\bpanic\w*"},
+    {"name": "Terminal apps", "title": r"\bprompt\b", "topics": ["tui"]},
+    {"name": "Wrong results"}]}
 
 
 def raw_pr(repository="example/library", number=1, state="open", merged_at=None,
@@ -75,6 +81,32 @@ class ContributionTests(unittest.TestCase):
         self.assertEqual(regions["PROJECTS"].count("[library]"), 1)
         self.assertIn("×2", regions["PROJECTS"])
         self.assertIn("into 1 project.", regions["COUNTS"])
+
+    def test_a_fix_is_sorted_by_choice_then_title_then_topics_then_default(self):
+        def kind(title, topics=(), **extra):
+            return kind_of(PullRequest("a/one", 7, title, "merged", topics=topics), {**KINDS, **extra})
+        self.assertEqual(kind("Stop panicking on empty input", ("tui",)), "Crashes")
+        self.assertEqual(kind("Keep trailing spaces", ("tui",)), "Terminal apps")
+        self.assertEqual(kind("Keep trailing spaces"), "Wrong results")
+        self.assertEqual(kind("Stop panicking", kind_overrides={"a/one#7": "Types"}), "Types")
+        self.assertEqual(kind("Stop panicking", kind_overrides={"a/one": "Types"}), "Types")
+        self.assertIsNone(kind("docs(prompt): explain panics"))
+
+    def test_a_new_merge_joins_its_row_with_its_language(self):
+        first = [PullRequest("a/one", 1, "Fix a panic", "merged", "2026-10-01", "Go")]
+        before = managed_contents(render(README, first, KINDS))["KINDS"]
+        self.assertIn("| **Crashes** | Go | [one](https://github.com/a/one/pull/1) |", before)
+        after = managed_contents(render(README, first + [
+            PullRequest("b/two", 2, "Avoid panic", "merged", "2026-10-02", "Rust", 9000)], KINDS))["KINDS"]
+        self.assertIn("| **Crashes** | Go, Rust | [two](https://github.com/b/two/pull/2) · [one]", after)
+        self.assertNotIn("Terminal apps", after)
+
+    def test_long_rows_name_the_best_known_projects_and_count_the_rest(self):
+        prs = [PullRequest(f"a/r{n}", n, "Fix a panic", "merged", "2026-10-01", "Go", n * 5000) for n in range(1, 8)]
+        table = managed_contents(render(README, prs, KINDS))["KINDS"]
+        self.assertIn("[r7]", table)
+        self.assertNotIn("[r2]", table)
+        self.assertIn("and 2 more |", table)
 
     def test_manual_text_and_upstream_credit_are_unchanged(self):
         updated = render(README, [PullRequest("example/library", 1, "Fix", "open")], CONFIG)

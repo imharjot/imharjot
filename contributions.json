@@ -58,5 +58,87 @@
     "google/go-github": "go-github",
     "getsentry/sentry-ruby": "Sentry Ruby",
     "python/typeshed": "typeshed"
+  },
+  "kinds": [
+    {
+      "name": "Crashes",
+      "title": "\\b(crash\\w*|panic\\w*|throw\\w*|segfault|deadlock\\w*|stack trace|\\w*Error raised|raising \\w*Error|TypeError|nil pointer|null pointer|exception)\\b"
+    },
+    {
+      "name": "Security and code checkers",
+      "title": "(\\b(security|vulnerab\\w*|xss|csrf|injection|eslint\\S*|lint\\w*)\\b|\\bG\\d{3}\\b)",
+      "topics": [
+        "security",
+        "static-analysis",
+        "linter",
+        "sast"
+      ]
+    },
+    {
+      "name": "Types",
+      "title": "(\\(types?\\)|\\b(typings?|type stubs?|type hints?|d\\.ts|overloads?)\\b)",
+      "topics": [
+        "typing",
+        "type-stubs"
+      ]
+    },
+    {
+      "name": "AI tools",
+      "title": "\\b(llms?|embeddings?|agents?|ollama|mcp)\\b",
+      "topics": [
+        "llm",
+        "llms",
+        "ai",
+        "agents",
+        "ai-agents",
+        "generative-ai",
+        "chatgpt",
+        "openai",
+        "rag"
+      ]
+    },
+    {
+      "name": "APIs and caching",
+      "title": "\\b(apis?|openapi|caches?|caching|cookies?|http|headers?|baggage|pagination|requests?|webhooks?|fetch|url|query)\\b",
+      "topics": [
+        "api",
+        "http",
+        "rest-api",
+        "web-framework",
+        "graphql",
+        "grpc"
+      ]
+    },
+    {
+      "name": "Parsers and formats",
+      "title": "(\\b(parser|parsing|lexers?|syntax|yaml|json|xml|csv|html|markdown|openapi|encod\\w*|decod\\w*|seriali[sz]\\w*|strptime)\\b)",
+      "topics": [
+        "parser",
+        "markdown",
+        "formatter",
+        "yaml",
+        "serialization"
+      ]
+    },
+    {
+      "name": "Terminal apps",
+      "title": "\\b(terminal|tui|prompts?|cursor|clipboard|cli|shell)\\b",
+      "topics": [
+        "terminal",
+        "tui",
+        "cli",
+        "command-line",
+        "shell"
+      ]
+    },
+    {
+      "name": "Wrong results"
+    }
+  ],
+  "default_kind": "Wrong results",
+  "kind_overrides": {
+    "mikefarah/yq#2939": "Parsers and formats",
+    "johnkerl/miller#2453": "Wrong results",
+    "postcss/postcss#2236": "Types"
   }
 }

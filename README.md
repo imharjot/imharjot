@@ -7,7 +7,7 @@
 </picture>
 </p>
 
-I'm Harjot, a tech enthusiast. I'm curious about all of it, from servers spread across the planet down to the atoms inside a chip, and the film is one zoom through the whole thing.
+I'm Harjot Singh, a software engineer and a tech enthusiast. I'm curious about all of it, from servers spread across the planet down to the atoms inside a chip, and the film is one zoom through the whole thing.
 
 By day I'm a backend engineer and tech lead in Delhi.
 
@@ -21,16 +21,20 @@ By day I'm a backend engineer and tech lead in Delhi.
 
 <!-- OSS:COUNTS:END -->
 
+<!-- OSS:KINDS:START -->
+
 | What I fixed | Languages | Projects |
 | :-- | :-- | :-- |
-| **APIs and caching** | TypeScript, Go, JavaScript | [Astro](https://github.com/withastro/astro/pull/18226) · [Medusa](https://github.com/medusajs/medusa/pull/15747) · [gRPC-Gateway](https://github.com/grpc-ecosystem/grpc-gateway/pull/7884) · [go-github](https://github.com/google/go-github/pull/4816) · [Fastify caching](https://github.com/fastify/fastify-caching/pull/192) |
-| **Terminal apps** | Go, TypeScript | [Bubble Tea](https://github.com/charmbracelet/bubbletea/pull/1888) · [Inquirer.js](https://github.com/SBoudrias/Inquirer.js/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) · [Clack](https://github.com/bombshell-dev/clack/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) |
-| **Parsers and formats** | Rust, PHP, Go | [Nushell](https://github.com/nushell/nushell/pull/19898) · [Symfony](https://github.com/symfony/symfony/pull/69840) · [yq](https://github.com/mikefarah/yq/pull/2939) · [league/commonmark](https://github.com/thephpleague/commonmark/pull/1232) |
-| **Wrong results** | PHP, Go, Python | [Carbon](https://github.com/briannesbitt/Carbon/pull/3428) · [Twig](https://github.com/twigphp/Twig/pull/5109) · [Miller](https://github.com/johnkerl/miller/pull/2453) · [Pillow](https://github.com/python-pillow/Pillow/pull/10943) |
-| **Crashes** | Go, JavaScript, Python | [Temporal Go SDK](https://github.com/temporalio/sdk-go/pull/3026) · [Autoprefixer](https://github.com/postcss/autoprefixer/pull/1605) · [urwid](https://github.com/urwid/urwid/pull/1927) |
-| **Security and code checkers** | Go, PHP, TypeScript | [gosec](https://github.com/securego/gosec/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) · [Psalm](https://github.com/vimeo/psalm/pull/17824) · [MobX](https://github.com/mobxjs/mobx/pull/4812) |
-| **Types** | TypeScript, Python | [PostCSS](https://github.com/postcss/postcss/pull/2236) · [Fastify multipart](https://github.com/fastify/fastify-multipart/pull/624) · [typeshed](https://github.com/python/typeshed/pull/17271) |
-| **AI tools** | Python, TypeScript | [GPT Researcher](https://github.com/assafelovic/gpt-researcher/pull/2193) · [MCO](https://github.com/mco-org/mco/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) · [Pipecat web client](https://github.com/pipecat-ai/pipecat-client-web/pull/319) |
+| **Wrong results** | Go, JavaScript, PHP, Python, TypeScript | [Gitea](https://github.com/go-gitea/gitea/pull/40843) · [Slate](https://github.com/ianstormtaylor/slate/pull/6449) · [Autoprefixer](https://github.com/postcss/autoprefixer/pull/1607) · [Carbon](https://github.com/briannesbitt/Carbon/pull/3428) · [GoReleaser](https://github.com/goreleaser/goreleaser/pull/7432) and 7 more |
+| **APIs and caching** | TypeScript, Go, JavaScript, Ruby, Rust | [Astro](https://github.com/withastro/astro/pull/18226) · [Medusa](https://github.com/medusajs/medusa/pull/15747) · [gRPC-Gateway](https://github.com/grpc-ecosystem/grpc-gateway/pull/7884) · [Windmill](https://github.com/windmill-labs/windmill/pull/13345) · [go-github](https://github.com/google/go-github/pull/4816) and 4 more |
+| **Parsers and formats** | Go, PHP, Python, Rust, TypeScript | [Nushell](https://github.com/nushell/nushell/pull/19898) · [Black](https://github.com/psf/black/pull/5911) · [Solid](https://github.com/solidjs/solid/pull/5498) · [Symfony](https://github.com/symfony/symfony/pull/69840) · [yq](https://github.com/mikefarah/yq/pull/2939) and 3 more |
+| **AI tools** | Python, Go, TypeScript | [T3 Code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) · [GPT Researcher](https://github.com/assafelovic/gpt-researcher/pull/2193) · [Hive](https://github.com/hivecommons/hive/pull/20433) · [MCO](https://github.com/mco-org/mco/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) |
+| **Crashes** | JavaScript, Go, Python | [Autoprefixer](https://github.com/postcss/autoprefixer/pull/1605) · [Browserslist](https://github.com/browserslist/browserslist/pull/981) · [Temporal Go SDK](https://github.com/temporalio/sdk-go/pull/3026) · [urwid](https://github.com/urwid/urwid/pull/1927) |
+| **Terminal apps** | TypeScript, Go, Rust | [Bubble Tea](https://github.com/charmbracelet/bubbletea/pull/1888) · [Atuin](https://github.com/atuinsh/atuin/pull/4836) · [Inquirer.js](https://github.com/SBoudrias/Inquirer.js/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) · [Clack](https://github.com/bombshell-dev/clack/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) |
+| **Types** | JavaScript, Python, TypeScript | [PostCSS](https://github.com/postcss/postcss/pull/2236) · [typeshed](https://github.com/python/typeshed/pull/17271) · [Fastify multipart](https://github.com/fastify/fastify-multipart/pull/624) · [Fastify Postgres](https://github.com/fastify/fastify-postgres/pull/219) |
+| **Security and code checkers** | Go, PHP, TypeScript | [MobX](https://github.com/mobxjs/mobx/pull/4812) · [gosec](https://github.com/securego/gosec/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) · [Psalm](https://github.com/vimeo/psalm/pull/17824) |
+
+<!-- OSS:KINDS:END -->
 
 <details>
 <summary>All the projects, by language</summary>

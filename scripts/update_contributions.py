@@ -18,7 +18,8 @@ from urllib.request import Request, urlopen
 
 
 ROOT = Path(__file__).resolve().parent.parent
-BLOCKS = ("COUNTS", "PROJECTS")
+BLOCKS = ("COUNTS", "KINDS", "PROJECTS")
+ROW_LIMIT = 5  # projects named per row of the "What I fixed" table; the full list is further down
 PR_URL = re.compile(r"https://github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)/pull/([1-9][0-9]*)\b")
 
 
@@ -63,6 +64,7 @@ class PullRequest:
     merged_at: str | None = None
     language: str | None = None
     stars: int = 0
+    topics: tuple[str, ...] = ()
 
     @property
     def url(self):
@@ -136,7 +138,8 @@ def collect_pull_requests(api, owner, readme):
         if state not in ("open", "closed", "merged"):
             raise ValueError("Unexpected pull-request state")
         prs.append(PullRequest(repo["full_name"], pr["number"], pr["title"], state, pr["merged_at"],
-                               repo.get("language"), repo.get("stargazers_count", 0)))
+                               repo.get("language"), repo.get("stargazers_count", 0),
+                               tuple(repo.get("topics") or ())))
     return prs
 
 
@@ -162,6 +165,60 @@ def by_project(prs):
     return sorted(projects.items(), key=lambda item: (-(item[1][0].stars // 5000), item[0].casefold()))
 
 
+def kind_of(pr, config):
+    """Name the row a merged PR belongs to, or None to leave it out of the table.
+
+    A choice written in contributions.json wins. Otherwise the title decides, because it
+    describes the fix; the repository's topics only describe the project, so they come second.
+    """
+    chosen = config.get("kind_overrides", {})
+    for key in (f"{pr.repository}#{pr.number}", pr.repository):
+        if key in chosen:
+            return chosen[key]
+    if re.match(r"\W*(docs|chore|ci|test|build)\b", pr.title, re.I):
+        return None  # not a fix
+    kinds = config.get("kinds", [])
+    for kind in kinds:
+        if kind.get("title") and re.search(kind["title"], pr.title, re.I):
+            return kind["name"]
+    for kind in kinds:
+        if set(kind.get("topics", ())) & set(pr.topics):
+            return kind["name"]
+    return config.get("default_kind")
+
+
+def kinds_table(merged, config, project_name):
+    """Build the "What I fixed" table: kind of fix, languages, best-known projects."""
+    rows = {kind["name"]: [] for kind in config.get("kinds", [])}
+    for pr in merged:
+        kind = kind_of(pr, config)
+        if kind:
+            rows.setdefault(kind, []).append(pr)
+    lines = []
+    # Biggest group first, so the order follows the work as it grows.
+    grouped = [(kind, by_project(prs)) for kind, prs in rows.items() if prs]
+    for kind, projects in sorted(grouped, key=lambda row: (-len(row[1]), row[0])):
+        counts = {}
+        for _, items in projects:
+            language = items[0].language or "Other"
+            counts[language] = counts.get(language, 0) + 1
+        languages = sorted(counts, key=lambda name: (-counts[name], name))
+        links = [f"[{project_name(repository)}]({project_url(repository, items, config['owner'])})"
+                 for repository, items in projects[:ROW_LIMIT]]
+        more = f" and {len(projects) - ROW_LIMIT} more" if len(projects) > ROW_LIMIT else ""
+        lines.append(f"| **{markdown_text(kind)}** | {', '.join(map(markdown_text, languages))} | {' · '.join(links)}{more} |")
+    if not lines:
+        return "No merged public pull requests yet."
+    return "\n".join(["| What I fixed | Languages | Projects |", "| :-- | :-- | :-- |", *lines])
+
+
+def project_url(repository, items, owner):
+    """One PR links straight to it; several link to the filtered list in that repository."""
+    if len(items) == 1:
+        return items[0].url
+    return search_url(f"{repository}/pulls", f"is:pr is:merged author:{owner}")
+
+
 def render(readme, prs, config):
     managed_contents(readme)
     owner = config["owner"]
@@ -178,9 +235,7 @@ def render(readme, prs, config):
     groups = {}
     for repository, items in projects:
         language = items[0].language or "Other"
-        # One PR links straight to it; several link to the filtered list in that repository.
-        url = items[0].url if len(items) == 1 else search_url(
-            f"{repository}/pulls", f"is:pr is:merged author:{owner}")
+        url = project_url(repository, items, owner)
         count = f" ×{len(items)}" if len(items) > 1 else ""
         groups.setdefault(language_names.get(language, language), []).append(
             f"[{project_name(repository)}]({url}){count}")
@@ -190,6 +245,7 @@ def render(readme, prs, config):
     contents = {
         "COUNTS": f"**[{plural(len(merged), 'pull request')} merged]({merged_url})** into "
                   f"{plural(len(projects), 'project')}.",
+        "KINDS": kinds_table(merged, config, project_name),
         "PROJECTS": "\n".join([
             "| Written in | Projects |", "| :-- | :-- |",
             *[f"| **{markdown_text(name)}** | {' · '.join(links)} |" for name, links in rows],
