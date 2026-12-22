@@ -7,31 +7,33 @@
 </picture>
 </p>
 
-I like knowing how the whole thing works, from the network down to the silicon. So the film never stops zooming.
+I'm Harjot, a tech enthusiast. I'm curious about all of it, from servers spread across the planet down to the atoms inside a chip, and the film is one zoom through the whole thing.
 
-By day I'm a backend engineer and tech lead in Delhi. The rest of the time I'm somewhere on this list.
+By day I'm a backend engineer and tech lead in Delhi.
 
-| Zoom level | What I've done there |
-| :-- | :-- |
-| **A planet of servers** | [lockd](https://github.com/imharjot/lockd), a lock service that survives a crash halfway. Fixes in [Temporal](https://github.com/temporalio/sdk-go/pull/3026), [NATS](https://github.com/nats-io/nats.go/pull/2329) and [gRPC-Gateway](https://github.com/grpc-ecosystem/grpc-gateway/pull/7884). |
-| **The app in your hand** | Fixes in [Astro](https://github.com/withastro/astro/pull/18226), [Solid](https://github.com/solidjs/solid/pull/5498) and [MobX](https://github.com/mobxjs/mobx/pull/4812). |
-| **The AI inside it** | Agents that ask before they change anything, in [deployment-console](https://github.com/imharjot/deployment-console). Search that answers from your own data. |
-| **The language it's written in** | Fixes in the [Nushell](https://github.com/nushell/nushell/pull/19898) parser, [Twig](https://github.com/twigphp/Twig/pull/5109) and [Black](https://github.com/psf/black/pull/5911). |
-| **Down to 64 bits** | In [Miller](https://github.com/johnkerl/miller/pull/2453), two huge negative numbers added up to exactly zero. Now they don't. |
-| **The core and below** | Nothing shipped here. I read about it for fun: die shots, IPC, caches, how a branch predictor guesses. |
+**Things I've built:** [lockd](https://github.com/imharjot/lockd) · [oversell](https://github.com/imharjot/oversell) · [deployment-console](https://github.com/imharjot/deployment-console) · [DropHouse](https://github.com/imharjot/drophouse)
 
 ## Open source
 
 <!-- OSS:COUNTS:START -->
 
-**[54 pull requests merged](https://github.com/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot%20-user%3Aimharjot)** into 45 projects.
+**[55 pull requests merged](https://github.com/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot%20-user%3Aimharjot)** into 46 projects.
 
 <!-- OSS:COUNTS:END -->
 
-Some of them: [Symfony](https://github.com/symfony/symfony/pull/69840) · [Astro](https://github.com/withastro/astro/pull/18226) · [Gitea](https://github.com/go-gitea/gitea/pull/40843) · [Black](https://github.com/psf/black/pull/5911) · [Pillow](https://github.com/python-pillow/Pillow/pull/10943) · [Nushell](https://github.com/nushell/nushell/pull/19898) · [MobX](https://github.com/mobxjs/mobx/pull/4812) · [PostCSS](https://github.com/postcss/postcss/pull/2236) · [Bubble Tea](https://github.com/charmbracelet/bubbletea/pull/1888) · [Temporal](https://github.com/temporalio/sdk-go/pull/3026).
+| What I fixed | Languages | Projects |
+| :-- | :-- | :-- |
+| **APIs and caching** | TypeScript, Go, JavaScript | [Astro](https://github.com/withastro/astro/pull/18226) · [Medusa](https://github.com/medusajs/medusa/pull/15747) · [gRPC-Gateway](https://github.com/grpc-ecosystem/grpc-gateway/pull/7884) · [go-github](https://github.com/google/go-github/pull/4816) · [Fastify caching](https://github.com/fastify/fastify-caching/pull/192) |
+| **Terminal apps** | Go, TypeScript | [Bubble Tea](https://github.com/charmbracelet/bubbletea/pull/1888) · [Inquirer.js](https://github.com/SBoudrias/Inquirer.js/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) · [Clack](https://github.com/bombshell-dev/clack/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) |
+| **Parsers and formats** | Rust, PHP, Go | [Nushell](https://github.com/nushell/nushell/pull/19898) · [Symfony](https://github.com/symfony/symfony/pull/69840) · [yq](https://github.com/mikefarah/yq/pull/2939) · [league/commonmark](https://github.com/thephpleague/commonmark/pull/1232) |
+| **Wrong results** | PHP, Go, Python | [Carbon](https://github.com/briannesbitt/Carbon/pull/3428) · [Twig](https://github.com/twigphp/Twig/pull/5109) · [Miller](https://github.com/johnkerl/miller/pull/2453) · [Pillow](https://github.com/python-pillow/Pillow/pull/10943) |
+| **Crashes** | Go, JavaScript, Python | [Temporal Go SDK](https://github.com/temporalio/sdk-go/pull/3026) · [Autoprefixer](https://github.com/postcss/autoprefixer/pull/1605) · [urwid](https://github.com/urwid/urwid/pull/1927) |
+| **Security and code checkers** | Go, PHP, TypeScript | [gosec](https://github.com/securego/gosec/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) · [Psalm](https://github.com/vimeo/psalm/pull/17824) · [MobX](https://github.com/mobxjs/mobx/pull/4812) |
+| **Types** | TypeScript, Python | [PostCSS](https://github.com/postcss/postcss/pull/2236) · [Fastify multipart](https://github.com/fastify/fastify-multipart/pull/624) · [typeshed](https://github.com/python/typeshed/pull/17271) |
+| **AI tools** | Python, TypeScript | [GPT Researcher](https://github.com/assafelovic/gpt-researcher/pull/2193) · [MCO](https://github.com/mco-org/mco/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) · [Pipecat web client](https://github.com/pipecat-ai/pipecat-client-web/pull/319) |
 
 <details>
-<summary>All the projects</summary>
+<summary>All the projects, by language</summary>
 
 <br>
 
@@ -41,10 +43,10 @@ Some of them: [Symfony](https://github.com/symfony/symfony/pull/69840) · [Astro
 | :-- | :-- |
 | **TypeScript and JavaScript** | [T3 Code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) ×2 · [Astro](https://github.com/withastro/astro/pull/18226) · [Medusa](https://github.com/medusajs/medusa/pull/15747) · [Solid](https://github.com/solidjs/solid/pull/5498) · [Slate](https://github.com/ianstormtaylor/slate/pull/6449) · [MobX](https://github.com/mobxjs/mobx/pull/4812) · [PostCSS](https://github.com/postcss/postcss/pull/2236) · [Autoprefixer](https://github.com/postcss/autoprefixer/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) ×2 · [Inquirer.js](https://github.com/SBoudrias/Inquirer.js/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) ×2 · [Plotly.js](https://github.com/plotly/plotly.js/pull/8234) · [Browserslist](https://github.com/browserslist/browserslist/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) ×2 · [Clack](https://github.com/bombshell-dev/clack/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) ×3 · [Orval](https://github.com/orval-labs/orval/pull/4809) · [Fastify caching](https://github.com/fastify/fastify-caching/pull/192) · [Fastify multipart](https://github.com/fastify/fastify-multipart/pull/624) · [Fastify Postgres](https://github.com/fastify/fastify-postgres/pull/219) · [Pipecat web client](https://github.com/pipecat-ai/pipecat-client-web/pull/319) |
 | **Go** | [Gitea](https://github.com/go-gitea/gitea/pull/40843) · [Bubble Tea](https://github.com/charmbracelet/bubbletea/pull/1888) · [K9s](https://github.com/derailed/k9s/pull/4062) · [gRPC-Gateway](https://github.com/grpc-ecosystem/grpc-gateway/pull/7884) · [GoReleaser](https://github.com/goreleaser/goreleaser/pull/7432) · [yq](https://github.com/mikefarah/yq/pull/2939) · [go-github](https://github.com/google/go-github/pull/4816) · [Miller](https://github.com/johnkerl/miller/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) ×2 · [Chroma](https://github.com/alecthomas/chroma/pull/1712) · [NATS Go client](https://github.com/nats-io/nats.go/pull/2329) · [gosec](https://github.com/securego/gosec/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) ×2 · [Hive](https://github.com/hivecommons/hive/pull/20433) · [Temporal Go SDK](https://github.com/temporalio/sdk-go/pull/3026) |
-| **Python** | [Black](https://github.com/psf/black/pull/5911) · [GPT Researcher](https://github.com/assafelovic/gpt-researcher/pull/2193) · [NiceGUI](https://github.com/zauberzeug/nicegui/pull/6635) · [Pillow](https://github.com/python-pillow/Pillow/pull/10943) · [MCO](https://github.com/mco-org/mco/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) ×2 · [urwid](https://github.com/urwid/urwid/pull/1927) |
+| **Python** | [Black](https://github.com/psf/black/pull/5911) · [GPT Researcher](https://github.com/assafelovic/gpt-researcher/pull/2193) · [NiceGUI](https://github.com/zauberzeug/nicegui/pull/6635) · [Pillow](https://github.com/python-pillow/Pillow/pull/10943) · [typeshed](https://github.com/python/typeshed/pull/17271) · [MCO](https://github.com/mco-org/mco/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) ×2 · [urwid](https://github.com/urwid/urwid/pull/1927) |
 | **PHP** | [Symfony](https://github.com/symfony/symfony/pull/69840) · [Carbon](https://github.com/briannesbitt/Carbon/pull/3428) · [Twig](https://github.com/twigphp/Twig/pull/5109) · [Psalm](https://github.com/vimeo/psalm/pull/17824) · [league/commonmark](https://github.com/thephpleague/commonmark/pull/1232) |
 | **Rust** | [Nushell](https://github.com/nushell/nushell/pull/19898) · [Atuin](https://github.com/atuinsh/atuin/pull/4836) · [Windmill](https://github.com/windmill-labs/windmill/pull/13345) |
-| **Ruby** | [sentry-ruby](https://github.com/getsentry/sentry-ruby/pull/3288) |
+| **Ruby** | [Sentry Ruby](https://github.com/getsentry/sentry-ruby/pull/3288) |
 
 <!-- OSS:PROJECTS:END -->
 

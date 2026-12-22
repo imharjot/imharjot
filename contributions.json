@@ -54,6 +54,9 @@
     "pingdotgg/t3code": "T3 Code",
     "thephpleague/commonmark": "league/commonmark",
     "pipecat-ai/pipecat-client-web": "Pipecat web client",
-    "hivecommons/hive": "Hive"
+    "hivecommons/hive": "Hive",
+    "google/go-github": "go-github",
+    "getsentry/sentry-ruby": "Sentry Ruby",
+    "python/typeshed": "typeshed"
   }
 }
