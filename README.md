@@ -17,7 +17,7 @@ By day I'm a backend engineer and tech lead in Delhi.
 
 <!-- OSS:COUNTS:START -->
 
-**[81 pull requests merged](https://github.com/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot%20-user%3Aimharjot)** into 58 projects.
+**[82 pull requests merged](https://github.com/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot%20-user%3Aimharjot)** into 59 projects.
 
 <!-- OSS:COUNTS:END -->
 
@@ -25,7 +25,7 @@ By day I'm a backend engineer and tech lead in Delhi.
 
 | What I fixed | Languages | Projects |
 | :-- | :-- | :-- |
-| **Wrong results** | Go, Python, JavaScript, PHP, TypeScript, Ruby | [Gitea](https://github.com/go-gitea/gitea/pull/40843) · [Slate](https://github.com/ianstormtaylor/slate/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) · [Symfony](https://github.com/symfony/symfony/pull/69950) · [highlight.js](https://github.com/highlightjs/highlight.js/pull/4621) · [Autoprefixer](https://github.com/postcss/autoprefixer/pull/1607) and 19 more |
+| **Wrong results** | Go, Python, JavaScript, PHP, TypeScript, Kotlin, Ruby | [Gitea](https://github.com/go-gitea/gitea/pull/40843) · [Slate](https://github.com/ianstormtaylor/slate/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) · [Symfony](https://github.com/symfony/symfony/pull/69950) · [highlight.js](https://github.com/highlightjs/highlight.js/pull/4621) · [Autoprefixer](https://github.com/postcss/autoprefixer/pull/1607) and 20 more |
 | **APIs and caching** | TypeScript, Go, JavaScript, Ruby, Rust | [Astro](https://github.com/withastro/astro/pull/18226) · [Medusa](https://github.com/medusajs/medusa/pull/15747) · [gRPC-Gateway](https://github.com/grpc-ecosystem/grpc-gateway/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) · [Autoprefixer](https://github.com/postcss/autoprefixer/pull/1612) · [Windmill](https://github.com/windmill-labs/windmill/pull/13345) and 6 more |
 | **Parsers and formats** | Go, PHP, Python, Rust, TypeScript | [Nushell](https://github.com/nushell/nushell/pull/19898) · [Black](https://github.com/psf/black/pull/5911) · [Solid](https://github.com/solidjs/solid/pull/5498) · [Symfony](https://github.com/symfony/symfony/pull/69840) · [yq](https://github.com/mikefarah/yq/pull/2939) and 3 more |
 | **AI tools** | Python, Go, JavaScript, TypeScript | [T3 Code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) · [GPT Researcher](https://github.com/assafelovic/gpt-researcher/pull/2193) · [TypeChat](https://github.com/microsoft/TypeChat/pull/577) · [Hive](https://github.com/hivecommons/hive/pull/20433) · [MCO](https://github.com/mco-org/mco/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) |
@@ -51,6 +51,7 @@ By day I'm a backend engineer and tech lead in Delhi.
 | **PHP** | [Symfony](https://github.com/symfony/symfony/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) ×2 · [Carbon](https://github.com/briannesbitt/Carbon/pull/3428) · [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet/pull/5258) · [Twig](https://github.com/twigphp/Twig/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) ×2 · [Psalm](https://github.com/vimeo/psalm/pull/17824) · [league/commonmark](https://github.com/thephpleague/commonmark/pulls?q=is%3Apr%20is%3Amerged%20author%3Aimharjot) ×2 |
 | **Rust** | [Nushell](https://github.com/nushell/nushell/pull/19898) · [Atuin](https://github.com/atuinsh/atuin/pull/4836) · [Windmill](https://github.com/windmill-labs/windmill/pull/13345) |
 | **Ruby** | [Sentry Ruby](https://github.com/getsentry/sentry-ruby/pull/3288) · [posthog-ruby](https://github.com/PostHog/posthog-ruby/pull/455) |
+| **Kotlin** | [posthog-android](https://github.com/PostHog/posthog-android/pull/1088) |
 
 <!-- OSS:PROJECTS:END -->
 
